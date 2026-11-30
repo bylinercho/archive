@@ -217,7 +217,7 @@ table.sp tr:hover td:not(:first-child){background:rgba(255,201,60,.08);color:var
 .refs{font-size:13px;color:var(--mute);padding-left:18px}.refs li{margin:7px 0}
 footer{text-align:center;padding:60px 20px 40px;color:var(--mute);font-size:13px}
 footer .display{font-size:clamp(40px,7vw,80px);display:block;margin-bottom:16px}
-</style>
+.name-blur{display:inline-block;filter:blur(4px);user-select:none;-webkit-user-select:none;pointer-events:none}</style>
 </head>
 <body>
 <div id="bar"></div>
@@ -235,7 +235,7 @@ footer .display{font-size:clamp(40px,7vw,80px);display:block;margin-bottom:16px}
     <div style="font-size:12px;letter-spacing:.3em;color:var(--y);font-weight:700;margin-bottom:18px">DATA JOURNALISM · 10-YEAR TRACKING</div>
     <h1 class="display">그때그때 달라요</h1>
     <div class="sub">범법 연예인의 비대칭적 자숙</div>
-    <div class="by">DSJA_5 TeamA+ · 고민성 양지혜 유현석 장예담 조찬희</div>
+    <div class="by">DSJA_5 TeamA+ · <span class="name-blur">○○○</span> <span class="name-blur">○○○</span> <span class="name-blur">○○○</span> <span class="name-blur">○○○</span> 조찬희</div>
   </div>
   <div class="cue">아래로 스크롤 ↓</div>
 </header>
@@ -476,7 +476,7 @@ footer .display{font-size:clamp(40px,7vw,80px);display:block;margin-bottom:16px}
   </div>
 </section>
 <div class="tape"></div>
-<footer><span class="display">감사합니다</span>DSJA_5 TeamA+ · 고민성 양지혜 유현석 장예담 조찬희<br>데이터: 2016.07.01~2026.07.06 SBS 연예뉴스 기사 중 유죄 확정 사례</footer>
+<footer><span class="display">감사합니다</span>DSJA_5 TeamA+ · <span class="name-blur">○○○</span> <span class="name-blur">○○○</span> <span class="name-blur">○○○</span> <span class="name-blur">○○○</span> 조찬희<br>데이터: 2016.07.01~2026.07.06 SBS 연예뉴스 기사 중 유죄 확정 사례</footer>
 
 <script>
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
