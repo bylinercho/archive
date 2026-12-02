@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>일관성과 공정성 — ABS가 바꾼 스트라이크 존</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme: dark;
+  --bg:#0b0d0c; --panel:#121513; --panel-2:#181c19; --ink:#eef2ee; --ink-2:#a9b2ab; --ink-3:#6c766f; --hair:#252a26;
+  --abs:#3ddc84; --ump:#ffb020; --red:#ff5d5d;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  font-size:17.5px;line-height:1.9;word-break:keep-all}
+.wrap{max-width:720px;margin:0 auto;padding:0 22px}
+.wide{max-width:1040px;margin:0 auto;padding:0 22px}
+.mono{font-family:var(--mono)}
+
+/* ---------- hero : scoreboard ---------- */
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;padding:60px 0}
+.led{position:absolute;inset:0;background-image:radial-gradient(color-mix(in srgb,var(--abs) 12%,transparent) 1.2px,transparent 1.6px);background-size:12px 12px;
+  mask-image:radial-gradient(70% 60% at 50% 45%,#000 30%,transparent 80%);opacity:.6}
+.hero .board{position:relative;border:1px solid var(--hair);background:rgba(18,21,19,.75);backdrop-filter:blur(3px);padding:20px 22px;border-radius:6px;display:inline-grid;grid-template-columns:repeat(3,auto);gap:4px 28px;font-family:var(--mono);margin-bottom:46px}
+.board .k{font-size:11px;color:var(--ink-3);letter-spacing:.18em}
+.board .v{font-size:30px;font-weight:800;line-height:1.1}
+.board .v.b{color:var(--abs)} .board .v.s{color:var(--ump)} .board .v.o{color:var(--red)}
+.dots{display:inline-flex;gap:6px;vertical-align:middle}
+.dots i{width:14px;height:14px;border-radius:50%;border:2px solid currentColor;display:block}
+.dots i.on{background:currentColor;animation:blink .4s steps(1) both var(--d)}
+@keyframes blink{0%{background:transparent}}
+.hero h1{position:relative;margin:0;font-size:clamp(52px,11vw,132px);line-height:.98;letter-spacing:-.055em;font-weight:900}
+.hero h1 .a{display:block;color:var(--abs)}
+.hero h1 .b{display:block}
+.hero h1 .amp{font-family:var(--mono);font-weight:700;color:var(--ink-3);font-size:.5em;letter-spacing:0;vertical-align:.4em;margin:0 .1em}
+.type{display:inline-block;white-space:nowrap;animation:typing .9s steps(3,end) .4s both}
+.type.t2{animation-delay:1.5s}
+@keyframes typing{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.hero .sub{position:relative;margin:30px 0 0;font-size:18px;color:var(--ink-2);max-width:560px;animation:fadein 1s 2.6s both}
+.hero .by{position:relative;margin-top:22px;font-family:var(--mono);font-size:12px;color:var(--ink-3);letter-spacing:.14em;animation:fadein 1s 2.8s both}
+@keyframes fadein{from{opacity:0;transform:translateY(10px)}}
+
+/* ---------- article ---------- */
+article p{margin:0 0 1.35em;color:#dfe5df}
+h2{margin:100px 0 30px;font-size:clamp(26px,4.2vw,38px);letter-spacing:-.04em;line-height:1.25}
+h2 small{display:block;font-family:var(--mono);font-size:12px;letter-spacing:.2em;color:var(--abs);margin-bottom:10px;font-weight:700}
+.word{color:var(--ump);font-weight:700}
+.hl-abs{color:var(--abs);font-weight:700}
+
+/* timeline strip */
+.strip{display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);margin:60px 0}
+.strip div{padding:16px 14px;border-right:1px solid var(--hair);opacity:.25;transition:opacity .6s var(--d)}
+.strip div:last-child{border-right:0}
+.strip.in div{opacity:1}
+.strip time{display:block;font-family:var(--mono);font-size:12px;color:var(--abs);font-weight:700}
+.strip b{display:block;font-size:14px;line-height:1.4;margin-top:4px}
+.strip span{font-size:12px;color:var(--ink-3);line-height:1.4;display:block;margin-top:4px}
+.strip .ump time{color:var(--ump)}
+.strip .red time{color:var(--red)}
+
+/* simulator */
+.sim{background:var(--panel);border:1px solid var(--hair);border-radius:10px;margin:44px 0 50px;overflow:hidden}
+.sim-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:14px 18px;border-bottom:1px solid var(--hair)}
+.sim-top h4{margin:0;font-size:15px}
+.disclaimer{font-family:var(--mono);font-size:11px;color:var(--ink-3);letter-spacing:.05em}
+.sim-body{display:grid;grid-template-columns:minmax(260px,340px) 1fr;gap:26px;padding:22px 18px}
+.zone svg{width:100%;height:auto;display:block}
+.zone .plate{fill:none;stroke:var(--ink-3);stroke-width:1.5}
+.zone .true{fill:none;stroke:var(--abs);stroke-width:2.5}
+.zone .today{fill:color-mix(in srgb,var(--ump) 10%,transparent);stroke:var(--ump);stroke-width:2;stroke-dasharray:6 5;transition:all .55s cubic-bezier(.2,.8,.2,1)}
+.zone .p{transition:fill .35s,stroke .35s,r .35s}
+.zone .p.k{stroke-width:2}
+.zone .p.diff{stroke:var(--red)!important;stroke-width:3}
+.ctrl .seg{display:inline-flex;border:1px solid var(--hair);border-radius:8px;overflow:hidden;margin-bottom:16px}
+.ctrl .seg button{font:inherit;font-size:14px;font-weight:700;padding:9px 16px;background:transparent;color:var(--ink-2);border:0;cursor:pointer;transition:.2s}
+.ctrl .seg button.on[data-m="ump"]{background:var(--ump);color:#111}
+.ctrl .seg button.on[data-m="abs"]{background:var(--abs);color:#111}
+.inn{display:flex;gap:4px;flex-wrap:wrap;margin:4px 0 6px}
+.inn button{font-family:var(--mono);font-size:13px;font-weight:700;width:34px;height:34px;border-radius:6px;border:1px solid var(--hair);background:var(--panel-2);color:var(--ink-2);cursor:pointer;transition:.2s}
+.inn button.on{border-color:var(--ump);color:var(--ump)}
+.inn.off button{opacity:.3;pointer-events:none}
+.lab{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);letter-spacing:.12em;margin-top:14px}
+.readout{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}
+.readout div{background:var(--panel-2);border-radius:8px;padding:12px}
+.readout b{display:block;font-family:var(--mono);font-size:28px;font-weight:800;line-height:1.1}
+.readout span{font-size:12px;color:var(--ink-2)}
+.readout .diffn b{color:var(--red)}
+.sim-legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--ink-2);margin-top:14px}
+.sim-legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.play{font:inherit;font-size:13px;font-weight:700;margin-left:8px;padding:6px 12px;border-radius:6px;border:1px solid var(--ump);background:transparent;color:var(--ump);cursor:pointer}
+
+/* voices */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:40px 0}
+.voice{background:var(--panel);border:1px solid var(--hair);border-radius:10px;padding:18px;position:relative;
+  opacity:0;transform:translateY(16px) rotate(-1deg);transition:.6s cubic-bezier(.2,.8,.2,1) var(--d)}
+.in .voice{opacity:1;transform:none}
+.voice .who{font-weight:800;font-size:16px}
+.voice .team{font-family:var(--mono);font-size:11px;color:var(--ink-3);letter-spacing:.08em}
+.voice p{margin:10px 0 0;font-size:14px;line-height:1.6;color:var(--ink-2)}
+.voice .tag{position:absolute;top:14px;right:14px;font-family:var(--mono);font-size:10.5px;font-weight:700;color:var(--red);border:1px solid var(--red);padding:1px 6px;border-radius:4px}
+.big-quote{margin:60px 0;font-size:clamp(15px,4.3vw,32px);white-space:nowrap;font-weight:900;letter-spacing:-.04em;line-height:1.4}
+.big-quote .q{color:var(--ink-3)}
+.big-quote .cite{display:block;margin-top:10px;font-size:13px;font-weight:500;color:var(--ink-3);letter-spacing:0}
+
+/* fairness matrix */
+.matrix{margin:44px 0 50px;border:1px solid var(--hair);border-radius:10px;overflow:hidden;background:var(--panel)}
+.matrix table{width:100%;border-collapse:collapse;font-size:14px}
+.matrix th,.matrix td{padding:13px 12px;border-bottom:1px solid var(--hair);text-align:center;vertical-align:middle}
+.matrix th{font-size:12.5px;color:var(--ink-2);font-weight:700;line-height:1.4}
+.matrix th.c-ump{color:var(--ump)} .matrix th.c-abs{color:var(--abs)}
+.matrix td:first-child,.matrix th:first-child{text-align:left;color:var(--ink);font-weight:700}
+.matrix tr:last-child td{border-bottom:0}
+.mk{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;font-weight:900;font-family:var(--mono);
+  transform:scale(0);transition:transform .45s cubic-bezier(.3,1.6,.5,1) var(--d)}
+.in .mk{transform:none}
+.mk.y{background:var(--abs);color:#0b0d0c}
+.mk.n{border:2px solid var(--red);color:var(--red)}
+.matrix .cap{padding:12px 14px;font-size:12px;color:var(--ink-3);border-top:1px solid var(--hair)}
+.matrix tr.key td{background:color-mix(in srgb,var(--abs) 6%,transparent)}
+
+/* ending */
+.ending{margin-top:110px;padding:110px 0 90px;border-top:1px solid var(--hair);position:relative;overflow:hidden}
+.ending .led{mask-image:linear-gradient(transparent,#000 40%,transparent)}
+.ending h3{position:relative;margin:0 0 34px;font-size:clamp(30px,6vw,64px);letter-spacing:-.05em;line-height:1.1;font-weight:900}
+.ending h3 span{color:var(--abs)}
+.ending p{position:relative}
+footer{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);padding:30px 0 60px;letter-spacing:.08em}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+#progress{position:fixed;left:0;top:0;height:3px;background:var(--abs);width:0;z-index:50}
+
+@media (max-width:760px){
+  .sim-body{grid-template-columns:1fr}
+  .voices{grid-template-columns:1fr}
+  .strip{grid-template-columns:1fr 1fr}
+  .strip div:nth-child(2n){border-right:0}
+  .strip div{border-bottom:1px solid var(--hair)}
+  .hero .board{grid-template-columns:repeat(3,auto);gap:4px 16px}
+}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .type{clip-path:none}
+  .reveal,.voice,.strip div{opacity:1;transform:none}
+  .mk{transform:none}
+}
+
+/* 본문 양쪽 정렬 */
+:is(article > p, .case > p, .coda > p, .intro .wrap > p, .chapter .wrap > p, .ending .wrap > p):not(.lede-quote):not(.big-quote):not(.big){text-align:justify;text-justify:inter-character}
+@media (max-width:600px){:is(article > p, .case > p, .coda > p, .intro .wrap > p, .chapter .wrap > p, .ending .wrap > p){text-align:left}}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+
+<section class="hero">
+  <div class="led"></div>
+  <div class="wrap">
+    <div class="board" aria-hidden="true">
+      <span class="k">BALL</span><span class="k">STRIKE</span><span class="k">OUT</span>
+      <span class="v b"><span class="dots"><i class="on" style="--d:.2s"></i><i class="on" style="--d:.4s"></i><i class="on" style="--d:.6s"></i></span></span>
+      <span class="v s"><span class="dots"><i class="on" style="--d:.8s"></i><i class="on" style="--d:1s"></i></span></span>
+      <span class="v o"><span class="dots"><i class="on" style="--d:1.2s"></i><i></i></span></span>
+    </div>
+    <h1><span class="a"><span class="type">일관성</span></span><span class="b"><span class="amp">&amp;</span><span class="type t2">공정성</span></span></h1>
+    <p class="sub">KBO리그 자동 투구 판정 시스템(ABS) 도입 첫해, 선수들의 의문과 팬들의 환호 사이에서 판정의 본질을 묻는다.</p>
+    <div class="by">글 조찬희 · 2024 SEASON</div>
+  </div>
+</section>
+
+<main class="wrap">
+<article>
+  <p class="reveal">한국야구위원회(이하 KBO) 2024년 2월 6일 보도자료를 통해 2024시즌부터 자동 투구 판정 시스템(ABS; Automatic Ball-Strike System)의 정식 도입을 발표했다. 프로야구 시즌 내내 논란의 중심에 있는 인간 심판의 볼-스트라이크 판정을 자동화함으로써 심판 판정의 공정성을 높이겠다는 목적이다.</p>
+  <p class="reveal">1982년 KBO리그가 창설된 이후로 볼-스트라이크 판정에 대한 논란은 매년 빠짐없이 제기되었다. 조금 과장하면 매 경기마다 논란이 되었다고 표현할 수도 있을 정도이다. 하나의 경기에서 타석마다 달라지는 일관성 없는 판정은 당사자인 선수들 뿐만 아니라 팬들까지도 분노케 했다. 심지어 경기 후반에는 주심이 빨리 퇴근하기 위해서 이기고 있는 팀에게 유리하게 판정한다는 <span class="word">‘퇴근존’</span>이라는 단어가 생기기도 했다.</p>
+  <p class="reveal">계속되는 판정 논란에 KBO는 빠르게 움직였다. KBO 퓨쳐스리그에서 2020시즌부터 일부 구장에 한해 ABS를 도입했다. 그리고 2024시즌부터는 KBO리그에도 ABS를 정식 도입하기로 결정했다.</p>
+</article>
+</main>
+
+<div class="wide">
+  <div class="strip reveal">
+    <div class="ump" style="--d:0s"><time>1982</time><b>KBO리그 창설</b><span>볼-스트라이크 판정 논란 시작</span></div>
+    <div style="--d:.12s"><time>2020</time><b>퓨처스리그 ABS</b><span>일부 구장 한정 도입</span></div>
+    <div style="--d:.24s"><time>2024.02.06</time><b>정식 도입 발표</b><span>KBO 보도자료</span></div>
+    <div style="--d:.36s"><time>2024 개막</time><b>KBO리그 ABS 시행</b><span>인간 심판 판정 자동화</span></div>
+    <div style="--d:.48s"><time>04.19</time><b>전 구장 S존 데이터 수집</b><span>통계자료 배포 예정</span></div>
+    <div class="red" style="--d:.6s"><time>04.26</time><b>황재균 퇴장</b><span>ABS 삼진 판정에 항의</span></div>
+  </div>
+</div>
+
+<main class="wrap">
+<article>
+  <p class="reveal">ABS의 등장은 KBO리그에 공정성과 일관성을 더해 선수들이 더욱 수준 높은 경기를 할 수 있을 것으로 기대되었다. 심판의 일관성 없는 판정이 사라졌기에 심판과 선수의 감정 싸움도 이제는 옛날 일이 되었다.</p>
+
+  <h2 class="reveal"><small>01 · 의문</small>“ABS 존이 움직인다면”</h2>
+  <p class="reveal">그러나 2024시즌이 개막한 지 한 달이 지나가는 시점, 베테랑 선수들을 중심으로 ABS에 대한 의문을 제기하는 선수들이 등장했다. KT 위즈의 내야수 황재균은 지난 4월 26일 인천 SSG 랜더스전에서 ABS의 삼진 판정에 항의하여 퇴장당했다. 또한 한화 이글스 투수 류현진은 인터뷰 중 ABS 존이 경기마다 다르다고 발언하며 ABS 존을 신뢰하지 못하는 모습을 보였다. 또한 NC 다이노스 외야수 박건우는 구장에 따라서 ABS 존이 다르다고 주장하며, 구장마다 구장 ABS의 특징을 찾아 적응해야 한다고 말했다.</p>
+</article>
+</main>
+
+<div class="wide">
+  <div class="voices reveal">
+    <div class="voice" style="--d:0s"><span class="tag">퇴장</span><div class="who">황재균</div><div class="team">KT 위즈 · 내야수</div><p>4월 26일 SSG전, ABS 삼진 판정에 항의하다 퇴장. “ABS 존이 움직인다면 말이 달라진다.”</p></div>
+    <div class="voice" style="--d:.15s"><div class="who">류현진</div><div class="team">한화 이글스 · 투수</div><p>ABS 존이 경기마다 다르다고 발언하며 ABS 존을 신뢰하지 못하는 모습.</p></div>
+    <div class="voice" style="--d:.3s"><div class="who">박건우</div><div class="team">NC 다이노스 · 외야수</div><p>구장에 따라 ABS 존이 다르다며, 구장마다 특징을 찾아 적응해야 한다고 주장.</p></div>
+  </div>
+</div>
+
+<main class="wrap">
+<article>
+  <p class="reveal">이에 KBO리그는 ABS의 그래픽 데이터를 공개하며 선수들의 발언을 정면으로 반박했다. 그럼에도 황재균은 “ABS 존이 움직인다면 말이 달라진다.”고 발언하며 ABS 논란은 쉽게 사그라들 기미가 보이지 않았다.</p>
+
+  <h2 class="reveal"><small>02 · 비교</small>같은 공, 다른 판정</h2>
+  <p class="reveal">여기서 한 가지 짚고 넘어갈 점이 있다. 선수들이 발언한 대로 경기마다 그리고 구장마다 ABS 존이 다르다고 가정해보자. 그렇다 하더라도 <span class="hl-abs">하나의 경기 안에서 두 팀은 동일한 ABS 존을 적용받으며</span> 공격과 수비를 진행한다는 점에서 공정성은 유지된다.</p>
+  <p class="reveal">다시 ABS가 시행되기 전인 2023시즌으로 돌아가 보면, 오로지 주심의 눈으로 판정되는 볼-스트라이크존(이하 S존)은 경기 내에서도 달랐다. 1회에 스트라이크 판정을 한 코스의 공이 4회에는 볼 판정을 받는 경우도 부지기수였다. 또한 경기에 배정되는 주심마다 S존이 달랐다. 구단의 전력분석 팀은 각 주심의 판정 성향을 분석해 선수들에게 경기마다 배정된 주심의 성향을 알려주기도 했다.</p>
+</article>
+</main>
+
+<div class="wide">
+  <div class="sim reveal" id="sim">
+    <div class="sim-top">
+      <h4>1회의 스트라이크가 4회에는 볼이 된다면</h4>
+      <span class="disclaimer">개념 설명용 시뮬레이션 · 실제 투구 데이터 아님</span>
+    </div>
+    <div class="sim-body">
+      <div class="zone" id="zone"></div>
+      <div class="ctrl">
+        <div class="seg" role="tablist">
+          <button class="on" data-m="ump" role="tab" aria-selected="true">2023 · 주심</button>
+          <button data-m="abs" role="tab" aria-selected="false">2024 · ABS</button>
+        </div>
+        <div class="lab">이닝 선택 <button class="play" id="play">▶ 1–9회 재생</button></div>
+        <div class="inn" id="inn"></div>
+        <div class="readout">
+          <div><b id="nK">0</b><span>스트라이크</span></div>
+          <div><b id="nB">0</b><span>볼</span></div>
+          <div class="diffn"><b id="nD">0</b><span>정해진 존과 다른 판정</span></div>
+        </div>
+        <div class="sim-legend">
+          <span><i style="background:var(--ink)"></i>스트라이크 판정</span>
+          <span><i style="border:2px solid var(--ink-3)"></i>볼 판정</span>
+          <span><i style="border:2px solid var(--red)"></i>정해진 존과 다른 판정</span>
+        </div>
+        <p style="font-size:13px;color:var(--ink-3);margin:14px 0 0;line-height:1.6">같은 위치에 들어온 공 30개를 이닝마다 다시 판정합니다. 주심 모드에서는 그날·그 이닝의 존(주황 점선)이 흔들리고, ABS 모드에서는 초록 존 하나로 고정됩니다.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+<article>
+  <p class="reveal">이렇듯 작년까지만 해도 각 심판마다 S존이 달라 시즌 전체 판정의 일관성을 당연히 기대할 수 없었고, 하나의 경기 내에서 매 이닝마다, 심지어 투구 하나마다 S존이 일관성을 보이지 못했다.</p>
+
+  <h2 class="reveal"><small>03 · 정의</small>공정한 경기란 무엇인가</h2>
+  <p class="reveal">공정한 스포츠 경기란 무엇인가. 양 팀이 동등한 환경과 일관성 있는 판정을 바탕으로 경기를 펼친다면 그것이 바로 공정한 스포츠 경기이다. ABS 존의 도입은 경기 내 일관적인 판정으로 공정한 경기를 위한 환경을 조성하고 있다.</p>
+
+  <div class="matrix reveal">
+    <table>
+      <thead><tr><th>판정 조건</th><th class="c-ump">2023<br>주심</th><th class="c-abs">ABS<br>선수 주장 가정</th><th class="c-abs">ABS<br>KBO 발표</th></tr></thead>
+      <tbody>
+        <tr><td>투구·이닝마다 같은 존</td><td><span class="mk n" style="--d:.1s">✕</span></td><td><span class="mk y" style="--d:.2s">✓</span></td><td><span class="mk y" style="--d:.3s">✓</span></td></tr>
+        <tr class="key"><td>한 경기 안 두 팀에 같은 존</td><td><span class="mk n" style="--d:.4s">✕</span></td><td><span class="mk y" style="--d:.5s">✓</span></td><td><span class="mk y" style="--d:.6s">✓</span></td></tr>
+        <tr><td>경기·구장마다 같은 존</td><td><span class="mk n" style="--d:.7s">✕</span></td><td><span class="mk n" style="--d:.8s">✕</span></td><td><span class="mk y" style="--d:.9s">✓</span></td></tr>
+      </tbody>
+    </table>
+    <div class="cap">‘선수 주장 가정’은 경기·구장마다 ABS 존이 다르다고 가정한 경우입니다. 그래도 강조된 행, 즉 한 경기 안의 공정성은 유지됩니다.</div>
+  </div>
+
+  <p class="reveal">심판마다 다르고 경기 내 이닝마다 다르던 S존에도 적응하여 경기를 뛰던 선수들이 과학적으로 일관성이 검증된 ABS 존에 항의하고 있다. 이는 과학적 데이터와 선수들의 체감 사이에 괴리가 있음을 보여주는 장면이다. 이 상황에 대해 인터넷 커뮤니티의 한 야구팬은 “엑셀 프로그램을 믿지 못해 주판을 굴리는 사람들”이라고 빗대어 표현하기도 했다.</p>
+
+  <p class="big-quote reveal"><span class="q">“</span>엑셀 프로그램을 믿지 못해 주판을 굴리는 사람들<span class="q">”</span><span class="cite">— 인터넷 커뮤니티의 한 야구팬</span></p>
+
+  <p class="reveal">앞서 언급한 ABS의 경기/구장 간 차이를 인정한 가정 또한 사실과 다르다. KBO는 공식 발표를 통해 10개 구단의 9개의 구장 모두 동일한 ABS 존으로 설정되어 있다고 밝혔다. 이를 입증하기 위해서 4월 19일부터 전 구장 S존 데이터를 수집하고 있으며 수집 데이터를 바탕으로 한 통계자료를 조만간 배포할 예정이라고 입장을 밝혔다.</p>
+  <p class="reveal">ABS에 대한 팬들의 의견은 매우 만족한다는 목소리가 압도적으로 크다. 경기를 관전하는 입장에서, 작년까지만 해도 일관적이지 않은, 편파가 의심되는 판정에 억울한 적도 많았지만 올해부터는 편파 판정 걱정 없이 마음 편히 경기를 볼 수 있다는 것이다. 실제로 야구 커뮤니티 내에서는 작년까지 이어진 S존 판정에 대한 갑론을박은 사라졌고, 선수들의 플레이에 더 집중하는 모습을 보인다.</p>
+</article>
+</main>
+
+<section class="ending">
+  <div class="led"></div>
+  <div class="wrap">
+    <h3 class="reveal">변하지 않는 <span>일관성</span>,<br>흔들림 없는 <span>공정성</span>.</h3>
+    <p class="reveal">더 높은 수준의 경기를 위하여, 큰 바람이 불고 있는 KBO리그이다. ABS의 바람은 지금이 아니더라도 언젠가는 불어올 바람이었다. 선수들도 점차 이 바람에 적응해 나가는 것이 필요해 보인다. 과학적 기술을 기반으로 한 ABS 시스템은 모든 선수에게 동일하게 적용되는 만큼, 장기적으로 선수의 퍼포먼스 향상은 물론 경기의 공정성 향상에 기여할 것이다. 스포츠 경기 판정의 궁극적 목표와 최종 지향점은 변하지 않는 일관성과 흔들림 없는 공정성이다.</p>
+    <footer>글 조찬희 · ABS = AUTOMATIC BALL-STRIKE SYSTEM</footer>
+  </div>
+</section>
+
+<script>
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* ---------------- simulator ---------------- */
+(function(){
+  // seeded PRNG so the illustration is the same every load
+  let s = 7; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const W = 300, H = 370, Z = {x1: 75, x2: 225, y1: 40, y2: 260};  // 고정 존
+  // 30개 공: 존 경계 근처에 분포
+  const P = [];
+  for (let i = 0; i < 30; i++){
+    const edge = i % 4, t = (Math.floor(i / 4) + .15 + rnd() * .7) / 8, off = (rnd() - .5) * 52;
+    let x, y;
+    if (edge === 0){ x = Z.x1 + off; y = Z.y1 + t * (Z.y2 - Z.y1); }
+    else if (edge === 1){ x = Z.x2 + off; y = Z.y1 + t * (Z.y2 - Z.y1); }
+    else if (edge === 2){ y = Z.y1 + off; x = Z.x1 + t * (Z.x2 - Z.x1); }
+    else { y = Z.y2 + off; x = Z.x1 + t * (Z.x2 - Z.x1); }
+    P.push({x, y});
+  }
+  // 이닝별 주심의 존 흔들림 (좌·우·위·아래 경계 이동, px)
+  const J = Array.from({length: 9}, () => [(rnd() - .5) * 40, (rnd() - .5) * 40, (rnd() - .5) * 40, (rnd() - .5) * 40]);
+  J[0] = [-18, 16, -10, 14];   // 1회: 넓은 존
+  J[3] = [16, -16, 14, -14];  // 4회: 좁은 존
+
+  const NS = "http://www.w3.org/2000/svg", root = document.getElementById("zone");
+  const svg = document.createElementNS(NS, "svg");
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.setAttribute("role", "img");
+  svg.setAttribute("aria-label", "스트라이크 존 판정 개념 시뮬레이션");
+  svg.innerHTML = `
+    <rect class="today" id="today" x="${Z.x1}" y="${Z.y1}" width="${Z.x2 - Z.x1}" height="${Z.y2 - Z.y1}" rx="2"/>
+    <rect class="true" x="${Z.x1}" y="${Z.y1}" width="${Z.x2 - Z.x1}" height="${Z.y2 - Z.y1}" rx="2"/>
+    <path class="plate" d="M110,300 h80 v12 l-40,22 l-40,-22 z"/>
+    ${P.map((p, i) => `<circle class="p" data-i="${i}" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="7"/>`).join("")}
+    <text x="${W / 2}" y="${H - 6}" text-anchor="middle" style="font:11px var(--mono);fill:var(--ink-3)">포수 시점</text>`;
+  root.appendChild(svg);
+  const today = svg.querySelector("#today"), dots = [...svg.querySelectorAll(".p")];
+
+  let mode = "ump", inning = 0;
+  const inn = document.getElementById("inn");
+  inn.innerHTML = Array.from({length: 9}, (_, i) => `<button data-i="${i}" class="${i ? "" : "on"}">${i + 1}</button>`).join("");
+
+  const inside = (p, z) => p.x >= z.x1 && p.x <= z.x2 && p.y >= z.y1 && p.y <= z.y2;
+  function render(){
+    const j = J[inning];
+    const z = mode === "abs" ? Z : {x1: Z.x1 + j[0], x2: Z.x2 + j[1], y1: Z.y1 + j[2], y2: Z.y2 + j[3]};
+    today.setAttribute("x", z.x1); today.setAttribute("y", z.y1);
+    today.setAttribute("width", z.x2 - z.x1); today.setAttribute("height", z.y2 - z.y1);
+    today.style.opacity = mode === "abs" ? 0 : 1;
+    let k = 0, b = 0, d = 0;
+    dots.forEach((el, i) => {
+      const call = inside(P[i], z), truth = inside(P[i], Z);
+      call ? k++ : b++; if (call !== truth) d++;
+      el.classList.toggle("k", call);
+      el.classList.toggle("diff", call !== truth);
+      el.style.fill = call ? "var(--ink)" : "transparent";
+      el.style.stroke = call ? "var(--ink)" : "var(--ink-3)";
+      el.style.strokeWidth = call ? 0 : 2;
+    });
+    document.getElementById("nK").textContent = k;
+    document.getElementById("nB").textContent = b;
+    document.getElementById("nD").textContent = d;
+    inn.querySelectorAll("button").forEach((x, i) => x.classList.toggle("on", i === inning));
+    inn.classList.toggle("off", mode === "abs");
+  }
+  inn.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; stop(); inning = +b.dataset.i; render(); });
+  document.querySelectorAll("#sim .seg button").forEach(b => b.addEventListener("click", () => {
+    document.querySelectorAll("#sim .seg button").forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-selected", x === b); });
+    mode = b.dataset.m; stop(); render();
+  }));
+  let timer = null;
+  const playBtn = document.getElementById("play");
+  function stop(){ if (timer){ clearInterval(timer); timer = null; playBtn.textContent = "▶ 1–9회 재생"; } }
+  playBtn.addEventListener("click", () => {
+    if (timer){ stop(); return; }
+    if (mode === "abs") document.querySelector('#sim .seg button[data-m="ump"]').click();
+    inning = 0; render(); playBtn.textContent = "■ 정지";
+    timer = setInterval(() => { inning++; if (inning > 8){ stop(); inning = 8; } render(); }, 900);
+  });
+  render();
+  // 처음 보일 때 자동 재생 1회
+  const sio = new IntersectionObserver(es => { if (es[0].isIntersecting && !reduce){ setTimeout(() => playBtn.click(), 700); sio.disconnect(); } }, {threshold: .5});
+  sio.observe(document.getElementById("sim"));
+})();
+
+/* ---------------- reveal / progress ---------------- */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }),
+  {threshold: .15, rootMargin: "0px 0px -6% 0px"});
+document.querySelectorAll(".reveal").forEach(n => io.observe(n));
+const pr = document.getElementById("progress");
+addEventListener("scroll", () => { const h = document.documentElement.scrollHeight - innerHeight; pr.style.width = (scrollY / h * 100) + "%"; }, {passive: true});
+</script>
+</body>
+</html>
