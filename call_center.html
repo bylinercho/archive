@@ -170,6 +170,12 @@ footer{text-align:center;padding:40px 20px 50px;color:var(--mute);font-size:13px
 .intro .meta{color:var(--mute);font-size:13px;margin-top:14px}
 .iv .dek{font-size:clamp(17px,1.8vw,20px);color:var(--ink2);font-weight:700;margin:0}
 .final .prose{color:#c9d3ee;margin:30px auto 0}
+
+/* article column: text centered, charts stay wide */
+.wrap>.kick,.wrap>.kicker,.wrap>h2,.wrap>h3,.wrap>.lead,.wrap>.howto,.wrap>.prose,.wrap>.dek,.wrap>.meta,.wrap>.quote{max-width:720px;margin-left:auto!important;margin-right:auto!important}
+.wrap>.prose{display:block;margin-bottom:36px}
+.wrap>.prose:last-child{margin-bottom:0}
+@media(max-width:600px){.prose{font-size:16px;line-height:1.85}}
 </style>
 </head>
 <body>

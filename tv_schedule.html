@@ -152,6 +152,12 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:40px 20px 50px
 .intro .dek{font-size:clamp(19px,2.2vw,26px);font-weight:800;color:var(--ink);max-width:760px;margin:0 0 10px;line-height:1.5;border-left:5px solid var(--red);padding-left:18px}
 .intro .meta{color:var(--mute);font-size:13px;margin:0 0 40px}
 .final .prose{margin:30px auto 0;max-width:720px}
+
+/* article column: text centered, charts stay wide */
+.wrap>.kick,.wrap>.kicker,.wrap>h2,.wrap>h3,.wrap>.lead,.wrap>.howto,.wrap>.prose,.wrap>.dek,.wrap>.meta,.wrap>.quote{max-width:720px;margin-left:auto!important;margin-right:auto!important}
+.wrap>.prose{display:block;margin-bottom:36px}
+.wrap>.prose:last-child{margin-bottom:0}
+@media(max-width:600px){.prose{font-size:16px;line-height:1.85}}
 </style>
 </head>
 <body>
