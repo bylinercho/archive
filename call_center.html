@@ -178,6 +178,11 @@ footer{text-align:center;padding:40px 20px 50px;color:var(--mute);font-size:13px
 @media(max-width:600px){.prose{font-size:16px;line-height:1.85}}
 
 /* stat strip (editorial) */
+.facts .fact .num{font-weight:800;font-size:clamp(30px,3.2vw,40px);letter-spacing:-.035em;font-variant-numeric:normal}
+.facts .fact .num .u{font-size:.5em;font-weight:700;margin-left:3px;letter-spacing:0}
+.facts .fact .num .sep{font-weight:400;opacity:.45;margin:0 .12em}
+.facts .fact .num .pre{font-size:.45em;font-weight:700;margin-right:5px;letter-spacing:0;align-self:center}
+
 .wrap>.facts{max-width:720px;margin:22px auto 0!important;grid-template-columns:repeat(3,1fr);gap:34px 28px}
 .facts .fact.card{background:none;border:0;border-top:3px solid var(--b);border-radius:0;box-shadow:none;padding:16px 0 0;text-align:left}
 .facts .fact.card:hover{transform:none;box-shadow:none}
@@ -326,12 +331,12 @@ footer{text-align:center;padding:40px 20px 50px;color:var(--mute);font-size:13px
   <div class="prose rv"><p>오전 7시 50분, K사 하청업체 상담원인 20대 C씨가 헤드셋을 쓰자마자 모니터엔 '일일 목표 150콜'과 '이석 0분'이 뜬다. 화장실 갈 시간조차 실시간으로 통제받으며 쳐내야 하는 무리한 목표치. 상담원을 짓누르는 건 수신기 너머의 폭언뿐만 아니라, 초 단위로 목을 죄어오는 원청의 실적 압박도 있었다.</p><p>한국노동연구원 조사에 따르면, 콜센터 상담원은 하루 100~200건의 콜을 받아내며, 8시간 근무시간 중 92.6%를 고객 응대에 쓰는 것으로 나타났다. 화장실 이용 시에도 '이석 체크'를 거쳐야 하며, 그사이 처리하지 못한 콜 수는 고스란히 개인의 실적 기록에 반영된다. 원청이 계약 조건으로 '20초 내 응답률 90% 이상' 같은 서비스 레벨을 못박아두면, 최소 인력으로 운영되는 현장의 업무 부담은 상담원 개인에게 가중된다.</p><p>근무 환경도 녹록지 않다. 책상 간격은 좁고, 기본적인 환기 시설이나 휴게 공간을 찾기 힘든 곳도 많다.</p><p>시스템 로그인 직후부터 통화 시간·처리 건수·이석 시간이 실시간으로 관리자 화면에 표시되며, 상담 녹음은 상시 청취의 대상이 된다. 이른바 '현대판 판옵티콘' 구조라고 할 수 있다. 원형 감옥의 중앙탑에서 재소자들을 감시하듯, 상담원들도 사내 시스템을 통해 근무시간 내내 관리자들의 감시에 짓눌린다. 여기에 '상담원-파트장-실장'으로 이어지는 단계적 실적 경쟁까지 더해지면서, 상담원은 하루 종일 감시와 평가에서 벗어나기 어렵다.</p></div>
   <h3 class="rv">숫자로 본 노동환경</h3>
   <div class="facts" id="facts">
-    <div class="card fact rv"><div class="num"><span><span data-c="100">0</span>–<span data-c="200">0</span>건</span></div><p>하루 상담원이 받는 콜</p><small>화장실 이용 시에도 '이석 체크' · 처리하지 못한 콜 수는 개인 실적 기록에 반영</small></div>
-    <div class="card fact rv d1"><div class="num"><span><span data-c="92.6" data-d="1">0</span>%</span></div><p>8시간 중 고객 응대에 쓰는 시간</p><small>한국노동연구원 조사</small></div>
-    <div class="card fact rv d2"><div class="num r"><span><span data-c="81.5" data-d="1">0</span>%</span></div><p>임금에 '불만족'한다는 응답</p><small>월 고정급 평균 200만원 내외, 극소수 S급 상담원도 250만원 · 콜센터 노조연대 조합원 357명 조사</small></div>
-    <div class="card fact rv d1"><div class="num"><span><span data-c="18">0</span>/21명</span></div><p>심리적 문제·수면 장애·스트레스성 질환 경험</p><small>취재팀 자체 설문조사 · 우울증, 공황장애, 이명, 소화불량 호소</small></div>
-    <div class="card fact rv d2"><div class="num"><span>약 <span data-c="0.1" data-d="1">0</span>%</span></div><p>노조 가입률</p><small>경력단절여성, 취업이 어려운 청년층 근무로 응집 어려움 · 공공기관 입찰 제안 요청서 평가항목에 '상담사 집단화 방지' 포함</small></div>
-    <div class="card fact rv d3"><div class="num"><span>1m</span></div><p>책상 간격 · 환기시설·휴게공간 부족</p><small>끊임없이 감시당하는 파놉티콘 구조 · 통화시간·처리건수·이석시간 실시간 관리자 화면 표시 · '상담자-파트장-실장' 단계적 실적 경쟁</small></div>
+    <div class="card fact rv"><div class="num"><span><span data-c="100">0</span><span class="sep">~</span><span data-c="200">0</span><span class="u">건</span></span></div><p>하루 상담원이 받는 콜</p><small>화장실 이용 시에도 '이석 체크' · 처리하지 못한 콜 수는 개인 실적 기록에 반영</small></div>
+    <div class="card fact rv d1"><div class="num"><span><span data-c="92.6" data-d="1">0</span><span class="u">%</span></span></div><p>8시간 중 고객 응대에 쓰는 시간</p><small>한국노동연구원 조사</small></div>
+    <div class="card fact rv d2"><div class="num r"><span><span data-c="81.5" data-d="1">0</span><span class="u">%</span></span></div><p>임금에 '불만족'한다는 응답</p><small>월 고정급 평균 200만원 내외, 극소수 S급 상담원도 250만원 · 콜센터 노조연대 조합원 357명 조사</small></div>
+    <div class="card fact rv d1"><div class="num"><span><span data-c="18">0</span><span class="sep">/</span>21<span class="u">명</span></span></div><p>심리적 문제·수면 장애·스트레스성 질환 경험</p><small>취재팀 자체 설문조사 · 우울증, 공황장애, 이명, 소화불량 호소</small></div>
+    <div class="card fact rv d2"><div class="num"><span><span class="pre">약</span><span data-c="0.1" data-d="1">0</span><span class="u">%</span></span></div><p>노조 가입률</p><small>경력단절여성, 취업이 어려운 청년층 근무로 응집 어려움 · 공공기관 입찰 제안 요청서 평가항목에 '상담사 집단화 방지' 포함</small></div>
+    <div class="card fact rv d3"><div class="num"><span>1<span class="u">m</span></span></div><p>책상 간격 · 환기시설·휴게공간 부족</p><small>끊임없이 감시당하는 파놉티콘 구조 · 통화시간·처리건수·이석시간 실시간 관리자 화면 표시 · '상담자-파트장-실장' 단계적 실적 경쟁</small></div>
   </div>
   <div class="prose after rv"><p>신체적·정신적 건강 부담 또한 크다. 우울증, 공황장애, 이명, 소화불량을 호소하는 상담원이 적지 않다. 취재팀 자체 설문 조사 결과, 상담원 21명 중 18명이 심리적 문제나 수면 장애, 스트레스성 질환을 겪은 경험이 있다고 응답했다.</p><p>임금 조건 역시 취약하다. 콜센터 상담원 월 고정급 평균은 200만 원 내외이고, 극소수의 S급 상담원들의 임금만 250만 원 수준으로 조사됐다. 임금에 '불만족'한다는 응답은 81.5%에 달했으며, 같은 업무를 수행하더라도 평가 등급(S등급·D등급)에 따라 상담원 간 월 급여 차이가 20만~50만 원까지 벌어지는 것으로 나타났다.</p></div>
   <h3 class="rv">원청 – 하청 구조의 덫</h3>
