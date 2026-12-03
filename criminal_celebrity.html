@@ -217,7 +217,17 @@ table.sp tr:hover td:not(:first-child){background:rgba(255,201,60,.08);color:var
 .refs{font-size:13px;color:var(--mute);padding-left:18px}.refs li{margin:7px 0}
 footer{text-align:center;padding:60px 20px 40px;color:var(--mute);font-size:13px}
 footer .display{font-size:clamp(40px,7vw,80px);display:block;margin-bottom:16px}
-.name-blur{display:inline-block;filter:blur(4px);user-select:none;-webkit-user-select:none;pointer-events:none}</style>
+.name-blur{display:inline-block;filter:blur(4px);user-select:none;-webkit-user-select:none;pointer-events:none}
+.prose{max-width:720px;font-size:clamp(16.5px,1.5vw,18.5px);line-height:1.9;color:var(--ink2);margin:26px 0 0}
+.prose p{margin:0 0 1.15em}.prose p:last-child{margin-bottom:0}
+.prose b,.prose strong{color:var(--ink)}
+.prose.after{margin-top:44px}
+.intro{padding:90px 0 40px}
+.intro .dek{font-size:clamp(19px,2.2vw,26px);font-weight:700;color:var(--ink);max-width:720px;margin:0;line-height:1.5;border-left:4px solid var(--y);padding-left:18px}
+.intro .meta{color:var(--mute);font-size:13px;margin-top:16px}
+.howto{font-size:13px;color:var(--mute);margin:26px 0 0}
+.concl .prose{margin:36px auto 0;text-align:left}
+</style>
 </head>
 <body>
 <div id="bar"></div>
@@ -240,12 +250,20 @@ footer .display{font-size:clamp(40px,7vw,80px);display:block;margin-bottom:16px}
   <div class="cue">아래로 스크롤 ↓</div>
 </header>
 
+<section class="ch intro" id="c0" data-t="들어가며">
+  <div class="wrap">
+    <p class="dek rv">출소 직후 방송 복귀 논란… 논란의 중심이 된 범법 연예인 자숙의 무게</p>
+    <p class="meta rv">데이터: 2016.07.01~2026.07.06 SBS 연예뉴스 기사 중 유죄 확정 사례</p>
+    <div class="prose rv"><p>[DSJA = TeamA+] 음주운전 뺑소니 혐의로 복역했던 가수 김호중 씨의 출소 직후 방송 복귀에 대한 엇갈린 반응이 이어지고 있다. 출소 직후 곧바로 방송에 복귀해도 될까. 선뜻 고개를 끄덕이기 어렵다. 죗값을 치렀다는 사실이 대중 앞에서의 활동을 정당화하는 '사회적 면죄부'가 될 수는 없기 때문이다.</p></div>
+  </div>
+</section>
+
 <!-- 01 공인 -->
 <section class="ch" id="c1" data-t="연예인은 공인인가?">
   <div class="wrap">
-    <div class="kicker rv">01 · 문제의식</div>
+    <div class="kicker rv">01 · 연예인이 공인?</div>
     <h2 class="display rv">연예인은 공인인가?</h2>
-    <p class="lead rv" style="max-width:none">공인(公人): 공적인 일에 종사하는 사람. 법적 정의는 없지만, 사회가 받아들이는 '공인'의 범위는 다릅니다.</p>
+    <div class="prose rv"><p>한국보건사회연구원에 따르면 초등학생 10명 중 4명은 연예인이나 운동선수를 꿈꾼다. 학생들의 장래 희망은 단순히 직업적 목표만을 의미하지 않는다. 학생들은 자신의 장래 희망이자 롤모델의 일거수일투족을 따라 하고자 한다. 연예인의 범죄 사실 하나가 가치관을 형성하는 시기의 학생들에게 부정적 영향을 끼친다.</p><p>우리는 연예인을 흔히 '공인'으로 인식한다. 국립국어원은 공인을 '공적인 일에 종사하는 사람'으로 정의하지만, 사회가 받아들이는 공인의 범주는 다르다. 한국언론진흥재단 조사에서 국민의 76.3%는 연예인을 공인으로 인식했고, 연예노조원 77.3%가 스스로를 공인이라고 답했다. 법원 또한 언론 소송 등에서 연예인을 '자발적·비정치적 공인'으로 판단해왔다. 영향력이 큰 만큼, 책임도 따른다는 말이다. 법원은 연예인이 자발적으로 대중 앞에 나서 명성과 경제적 이익을 얻는 만큼 비판과 사회적 검증도 감수해야 한다고 본다. 대중의 인식도 다르지 않다.</p></div>
     <div class="cards3">
       <div class="card rv"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="24" cy="14" r="6"/><path d="M12 40c0-8 5-13 12-13s12 5 12 13"/><path d="M8 18c-3 3-3 9 0 12M40 18c3 3 3 9 0 12"/></svg><h4>대중적 영향력</h4><p>사회 전반에 명성이 있고, 대중에게 설득력과 영향력을 행사하는가?</p></div>
       <div class="card rv d1"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="24" cy="24" r="8"/><path d="M24 4v8M24 36v8M4 24h8M36 24h8M10 10l6 6M32 32l6 6M38 10l-6 6M16 32l-6 6"/></svg><h4>사회적 파급력</h4><p>대중의 관심을 통해 막대한 경제적 이익을 누리고, 파급력을 사회에 투영하는가?</p></div>
@@ -273,9 +291,9 @@ footer .display{font-size:clamp(40px,7vw,80px);display:block;margin-bottom:16px}
 <!-- 자숙 -->
 <section class="ch" id="c2" data-t="자숙(自肅)">
   <div class="wrap">
-    <div class="kicker rv">02 · 문제의식</div>
+    <div class="kicker rv">02 · 자숙, '자신의 행동을 스스로 조심함'</div>
     <h2 class="display rv">자숙 自肅</h2>
-    <p class="lead rv">'자신의 행동을 스스로 조심함.' 자숙은 단순히 활동을 쉬는 시간이 아니라,<br>다시 대중 앞에 설 자격이 있는지 가늠하는 과정입니다.</p>
+    <div class="prose rv"><p>범법 연예인의 자숙은 단순히 활동을 중단하는 시간이 아니다. 사회적 물의를 일으킨 연예인이 자신의 책임을 어떻게 감당하는지, 다시 대중 앞에 설 자격이 있는지를 가늠하는 과정이다. 별다른 책임을 다하지 않은 채 빠르게 복귀한다면 '잘못을 저질러도 시간이 지나면 다시 활동할 수 있다'는 잘못된 신호를 사회에 줄 수 있다. 연예인들의 위법 행위와 짧은 자숙 뒤 반복되는 복귀는 범죄의 심각성을 희석시키고 사회 전반의 도덕적 불감증을 야기한다.</p><p>『한국심리학회지: 사회 및 성격』에 따르면 동일한 위법행위의 행위자가 공인일 경우 일반인에 비해 대중은 더 강한 비난과 엄격한 처벌을 요구하는 것으로 나타났다. 직업 복귀를 위해 요구되는 이른바 '자숙 기간(용서의 기준)' 역시 공인으로 인식될수록 유의미하게 길었다.</p><p>실제로 연예계에서 치명적 중범죄를 저질렀을 때 짊어지는 책임과 무게는 어떨까.</p></div>
     <div class="grid2" style="margin-top:44px">
       <div class="rv">
         <div class="card" style="background:rgba(255,255,255,.06)">
@@ -302,42 +320,13 @@ footer .display{font-size:clamp(40px,7vw,80px);display:block;margin-bottom:16px}
   </div>
 </section>
 
-<!-- 스포츠 vs 연예계 -->
-<section class="ch" id="c3" data-t="스포츠 vs 연예계" style="background:var(--bg2)">
-  <div class="wrap">
-    <div class="kicker rv">03 · 문제의식</div>
-    <h2 class="display rv">스포츠 협회 징계 규정</h2>
-    <p class="lead rv">K리그와 KBO는 범죄 유형별로 자격정지·출장정지·제재금을 명확히 규정합니다.</p>
-    <div style="overflow-x:auto" class="rv">
-    <table class="sp">
-      <tr><th style="width:90px"></th><th>K리그 기준</th><th>KBO 기준</th></tr>
-      <tr><td>마약</td><td>도핑 규정 위반 또는 반사회적 행위로 간주하여 제재</td><td>무기 또는 1년 이상의 실격</td></tr>
-      <tr><td>폭행</td><td>3개월 이상 자격정지 · 5경기 이상 출장정지 · 500만원 이상 제재금</td><td>2개월 이상 참가활동정지 · 50경기 이상 출장정지 · 500만원 이상 제재금</td></tr>
-      <tr><td>성범죄</td><td>(강간 등) 제명 · (기타 성범죄) 6개월 이상 자격정지<br>10경기 이상 출장정지 · 1천만원 이상 제재금</td><td>(성폭행·추행) 영구, 무기 또는 1년 이상 실격<br>(성희롱) 20경기 이상 출장정지 · 200만원 이상 제재금</td></tr>
-      <tr><td>도박</td><td>제명 · 1년 이상의 자격정지 및 출장정지 · 1천만원 이상 제재금 · 사회봉사</td><td>1개월 이상 참가활동정지 · 30경기 이상 출장정지 · 300만원 이상 제재금</td></tr>
-      <tr><td>음주운전</td><td>(면허정지) 8~15경기 출장정지 · 500만원 이상 제재금<br>(면허취소) 15~25경기 출장정지 · 800만원 이상 제재금</td><td>(면허정지) 70경기 출장정지 · (면허취소) 1년 실격처분<br>(2회) 5년 실격 · (3회 이상) 영구 실격</td></tr>
-    </table></div>
-    <div class="reveal-q" id="rq"><div class="ta">스포츠계에는 규정 존재</div><div class="tb">연예계는?</div><div class="hint">클릭하거나 스크롤하면 나타납니다</div></div>
-
-    <div class="law">
-      <div class="card rv"><div class="kicker" style="margin:0 0 6px">2019년 7월 · 오영훈 의원 대표발의</div><h4 style="margin:0 0 10px;font-size:22px">방송법 일부개정안</h4><p style="margin-bottom:10px;display:flex;gap:.3em"><span style="flex:none"><b style="color:#fff">배경</b> ·</span><span>방송에 출연하는 연예인의 범죄 사례 급증.<br>방송의 공적 책임을 위해 범죄자 출연 제재 필요.</span></p><span class="stamp" id="stamp">상정 불발</span></div>
-      <div class="card rv d1"><b style="color:#fff">방송 출연 금지 대상 (금고 이상의 형 확정자)</b><div style="margin-top:10px"><span class="tag">마약류 관련 범죄</span><span class="tag">성폭력·아동청소년 성범죄</span><span class="tag">음주운전</span><span class="tag">도박</span></div><p style="margin-top:8px">위반 시 제작자 벌칙 규정 신설<br>— 그러나 과학기술정보방송통신위원회 심사 안건으로 <b style="color:#fff">상정되지 못했습니다.</b></p></div>
-    </div>
-  </div>
-</section>
-
 <!-- 기획 · 수집 -->
 <section class="ch" id="c4" data-t="기획의도 · 데이터 수집">
   <div class="wrap">
-    <div class="kicker rv">04 · 기획의도 &amp; 데이터 수집</div>
-    <h2 class="display rv">'그 연예인'은<br>얼마나 자숙했는가</h2>
-    <p class="lead rv">대중은 복귀를 감정적으로는 수용하지만,<br>복귀 패턴의 실태를 보여주는 객관적 지표는 부족합니다.</p>
-    <div class="cards3">
-      <div class="card rv"><h4>감정적 비난 한계 극복</h4><p>구체적 데이터 없이 단순하게<br>'그 연예인은 자숙 기간이 너무 짧았어.'</p></div>
-      <div class="card rv d1"><h4>메커니즘 시각화</h4><p>평균 자숙 기간을 정량적으로 밝혀내고 시각화<br>(웹 크롤링을 통한 데이터 수집/세분화)</p></div>
-      <div class="card rv d2"><h4>복귀 통로 실태 파악</h4><p>지상파 자격 제한을 우회한 유튜브나 OTT 등<br>타 플랫폼으로의 편법 복귀 실태 파악</p></div>
-    </div>
-    <h3 class="rv" style="margin:70px 0 0;font-size:22px">데이터는 이렇게 모았습니다</h3>
+    <div class="kicker rv">03 · 10년 치 기사를 추적했다</div>
+    <h2 class="display rv">같은 마약에 한 명은 6개월,<br>한 명은 7년?</h2>
+    <div class="prose rv"><p>본 기사는 지난 10년간 SBS연예뉴스에 보도된 연예인 범죄 기사 가운데 ▲마약 ▲폭행 ▲성범죄 ▲도박 ▲음주운전 범죄의 유죄가 확정된 사례를 추적했다.</p></div>
+    <h3 class="rv" style="margin:56px 0 0;font-size:20px">데이터는 이렇게 모았다</h3>
     <div class="reasons">
       <div class="rv"><span class="n">1</span><p style="margin:0"><b>2016.07.01 ~ 2026.07.06 · 최근 10년</b><span>선행 연구(2025)는 2006~2012년 사건만 다뤘고, 최근 10년 연예인 범행 데이터 분석 기사는 부재. 미투·버닝썬 사건 이후를 반영.</span></p></div>
       <div class="rv d1"><span class="n">2</span><p style="margin:0"><b>SBS 연예뉴스 선정</b><span>국내 언론사 중 연예기사를 독립 카테고리로 장기간 축적한 사례가 많지 않고, SBS 연예뉴스가 가장 방대한 연예기사 아카이브를 제공.</span></p></div>
@@ -358,9 +347,10 @@ footer .display{font-size:clamp(40px,7vw,80px);display:block;margin-bottom:16px}
 <!-- 분석 -->
 <section class="ch" id="c5" data-t="데이터 분석">
   <div class="wrap">
-    <div class="kicker rv">05 · 데이터 분석</div>
+    <div class="kicker rv">04 · 범죄별 자숙 기간</div>
     <h2 class="display rv">범죄별 자숙기간 추적</h2>
-    <p class="lead rv" style="max-width:none">범죄 유형을 고르고, 범례를 눌러 형량별로 걸러보세요. 막대에 마우스를 올리면 상세가 나옵니다.<br>점선 확장은 아직 복귀하지 않은 '진행 중' 자숙입니다.</p>
+    <div class="prose rv"><p>데이터 분석 결과는 대중의 상식과는 크게 동떨어져 있었다. 범죄의 경중이나 법원으로부터 받은 형량은 연예인들의 복귀 시점과 자숙 기간을 결정하는 기준이 되지 못했다.</p></div>
+    <p class="howto rv">범죄 유형을 고르고, 범례를 눌러 형량별로 걸러보세요. 막대에 마우스를 올리면 상세가 나옵니다. 점선 확장은 아직 복귀하지 않은 '진행 중' 자숙입니다.</p>
     <div class="tabs rv" id="tabs"></div>
     <div id="stats" class="stats"></div>
     <div class="panel">
@@ -376,8 +366,20 @@ footer .display{font-size:clamp(40px,7vw,80px);display:block;margin-bottom:16px}
 <!-- 비교 -->
 <section class="ch" id="c6" data-t="범죄별 비교" style="background:var(--bg2)">
   <div class="wrap">
-    <div class="kicker rv">06 · 한눈에 비교</div>
+    <div class="kicker rv">05 · 형량과 자숙은 비례하지 않았다</div>
     <h2 class="display rv">같은 범죄, 같은 형량인데<br>자숙은 제각각</h2>
+    <div class="prose rv"><p>가장 높은 복귀율을 기록한 범죄 유형은 '음주운전'이었다. 분석 대상이 된 음주운전 범법 연예인 17명 중 무려 14명(82.4%)이 평균 1년 11개월의 자숙을 거쳐 다시 활동을 재개했다. 흥미로운 점은 형량과 자숙 기간이 전혀 비례하지 않았다는 사실이다. 벌금형을 선고받은 그룹의 평균 자숙 기간은 약 2년 2개월로, 오히려 징역형 집행유예를 선고받은 그룹의 평균 자숙 기간(1년 5개월)보다 길었다. 법적 처벌이 가볍다고 해서 반드시 빠르게 복귀하는 것도 아니었으며, 징역형 집행유예라는 더 무거운 법적 책임을 졌음에도 불구하고 노엘(장용준)처럼 1년 7개월 만에 복귀를 시도하는 등 고무줄식 자숙이 이어졌다.</p><p>마약 범죄는 22명으로 표본이 가장 많은 범죄였다. 마약도 음주운전과 마찬가지로 형량과 자숙 기간은 비례하지 않았다. 징역형 집행유예 자숙기간은 평균 1년 10개월이었고, 벌금형 자숙기간은 평균 3년 6개월이었다. 한편 같은 형량 내에서 자숙기간의 큰 편차가 존재했다. 동일하게 징역형 집행유예의 판결을 받은 씨잼은 6개월 만에 복귀한 반면 탑(최승현)은 7년의 자숙 시간을 갖는 등 같은 형량에도 결과가 극단적으로 갈렸다.</p></div>
+    <div class="cmp" style="margin-top:34px">
+      <div class="panel rv" id="cmpD"><h4>음주운전 · 형량별 평균 자숙</h4>
+        <div class="pair"><div class="cl"><div class="v">2년 2개월</div><div class="bx" data-h="26" style="background:var(--fine)"></div></div><div class="cl"><div class="v">1년 5개월</div><div class="bx" data-h="17" style="background:var(--susp)"></div></div></div>
+        <div class="lblrow"><div>벌금형</div><div>징역형 집행유예</div></div>
+        <p class="small">가벼운 벌금형이 더 오래 자숙 — 형량과 자숙은 비례하지 않았다</p></div>
+      <div class="panel rv d1" id="cmpM"><h4>마약 · 형량별 평균 자숙</h4>
+        <div class="pair"><div class="cl"><div class="v">3년 6개월</div><div class="bx" data-h="42" style="background:var(--fine)"></div></div><div class="cl"><div class="v">1년 10개월</div><div class="bx" data-h="22" style="background:var(--susp)"></div></div></div>
+        <div class="lblrow"><div>벌금형</div><div>징역형 집행유예</div></div>
+        <p class="small">같은 집유 안에서도 씨잼 6개월 vs 탑 7년 7개월</p></div>
+    </div>
+    <div class="prose after rv"><p>폭행 혐의로 유죄가 확정된 연예인의 복귀율은 63.6%로, 평균 자숙 기간은 약 1년에 불과했다. 이 중 벌금형을 받은 이들은 평균 8개월 만에 전원(100%) 복귀했다. 폭행죄의 경우 대부분 피해자와의 합의로 사건이 종결되는 특성이 있어 형량에 따른 자숙 기간을 비교하기는 어려웠다. 다만 김창렬처럼 범죄를 저지르고도 계속 연예계 활동을 이어가는 이가 있는 반면, 수년째 미디어를 떠나는 이가 공존하는 등 편차가 극심했다. 또한 도박 범죄로 물의를 일으킨 이들은 대중의 시선이 닿지 않는 일본 등 해외 활동을 통해 우선 복귀하는 우회로를 택했다. 반면 '성범죄'의 경우, 복귀한 사례가 단 1명에 불과해, 다른 범죄 유형에 비해 대중이 보다 엄격한 잣대를 적용하고 있음이 확인됐다.</p></div>
     <div class="panel rv" style="margin-top:34px">
       <h4 style="margin:0 0 4px">범죄별 복귀율</h4>
       <div class="small" style="margin:0 0 18px">유죄 확정 연예인 중 복귀한 비율 (복귀자 수 / 전체 인원)</div>
@@ -389,25 +391,15 @@ footer .display{font-size:clamp(40px,7vw,80px);display:block;margin-bottom:16px}
       <div class="strip" id="strip"></div><div class="sax" id="sax"></div>
       <div class="takeaway">같은 범죄 안에서도 편차가 극심하다</div>
     </div>
-    <div class="cmp" style="margin-top:20px">
-      <div class="panel rv" id="cmpD"><h4>음주운전 · 형량별 평균 자숙</h4>
-        <div class="pair"><div class="cl"><div class="v">2년 2개월</div><div class="bx" data-h="26" style="background:var(--fine)"></div></div><div class="cl"><div class="v">1년 5개월</div><div class="bx" data-h="17" style="background:var(--susp)"></div></div></div>
-        <div class="lblrow"><div>벌금형</div><div>징역형 집행유예</div></div>
-        <p class="small">가벼운 벌금형이 더 오래 자숙 — 형량과 자숙은 비례하지 않았다</p></div>
-      <div class="panel rv d1" id="cmpM"><h4>마약 · 형량별 평균 자숙</h4>
-        <div class="pair"><div class="cl"><div class="v">3년 6개월</div><div class="bx" data-h="42" style="background:var(--fine)"></div></div><div class="cl"><div class="v">1년 10개월</div><div class="bx" data-h="22" style="background:var(--susp)"></div></div></div>
-        <div class="lblrow"><div>벌금형</div><div>징역형 집행유예</div></div>
-        <p class="small">같은 집유 안에서도 씨잼 6개월 vs 탑 7년 7개월</p></div>
-    </div>
   </div>
 </section>
 
 <!-- 복귀경로 -->
 <section class="ch" id="c7" data-t="복귀 경로">
   <div class="wrap">
-    <div class="kicker rv">07 · 복귀 경로</div>
+    <div class="kicker rv">06 · 복귀 경로</div>
     <h2 class="display rv">방송 출연이 막혀도<br>길은 많았다</h2>
-    <p class="lead rv">지상파가 문을 닫아도 음반, 영화, 유튜브, OTT, 해외 활동으로 우회합니다.</p>
+    <div class="prose rv"><p>연예인들이 이처럼 법적 처벌이나 대중의 시선에 아랑곳하지 않고 복귀할 수 있던 배경에는 다양화된 복귀 경로가 있었다. 지상파 방송 출연이 제한되더라도 이들에게는 너무나 많은 선택지가 존재했다. 조사 결과 가장 높은 비중을 차지한 복귀 경로는 음반 발매(13건)였으며, 영화(4건), 유튜브(3건), OTT 드라마(3건), 콘서트(3건) 등이 뒤를 이었다.</p><p>전통적인 미디어 환경에서는 지상파의 출연 정지 처분이 곧 연예계 퇴출을 의미했지만, 이제는 방송 출연 제한의 영향력이 미치지 않는 유튜브나 OTT 같은 디지털 플랫폼이 범법 연예인들의 안락한 대피소가 되어주고 있는 것이다. 이에 더해 해외 라이브 공연이나 해외 팬미팅, 해외 음반 발매 등 국내 여론을 우회하는 방식까지 동원되며 범법 연예인들의 자숙은 어느덧 '눈치 보기식 휴식기'로 전락했다.</p></div>
     <div class="paths" style="margin-top:36px">
       <div class="panel rv"><h4 style="margin:0 0 16px">전체 복귀 경로 (건)</h4><div class="chwrap" style="padding-top:6px" id="pathchart"></div>
         <div class="legend" style="margin:14px 0 0" id="plegend"></div></div>
@@ -422,39 +414,37 @@ footer .display{font-size:clamp(40px,7vw,80px);display:block;margin-bottom:16px}
   </div>
 </section>
 
-<!-- 결과 -->
-<section class="ch" id="c8" data-t="결과" style="background:var(--bg2)">
+<!-- 스포츠 vs 연예계 -->
+<section class="ch" id="c3" data-t="스포츠 vs 연예계" style="background:var(--bg2)">
   <div class="wrap">
-    <div class="kicker rv">08 · 결과</div>
-    <h2 class="display rv">데이터가 말해준 것</h2>
-    <div class="common rv" style="margin-top:28px"><span style="color:var(--y);font-size:14px;letter-spacing:.2em">공통점</span><br>동일 범죄 및 형량 내에서도 <em>자숙 기간의 편차가 크고</em>,<br>형량 간 비례성이 뚜렷하지 않으며, 복귀 방법은 우회 플랫폼 등에 의해 다양화</div>
-    <div class="res">
-      <div class="panel rv chips">
-        <div><b>음주운전</b><span>평균 2년이면 활동 재개. 복귀율이 가장 높음</span></div>
-        <div><b>마약</b><span>씨잼 6개월 vs 탑 7년. 같은 죄목도 결과가 크게 갈림</span></div>
-        <div><b>도박</b><span>복귀자 5명 중 3명이 국내가 아닌<br>일본 활동으로 먼저 복귀</span></div>
-        <div><b>성범죄</b><span>복귀한 사람이 단 한 명. 다른 범죄와 확연히 다른 양상</span></div>
-        <div style="border:0"><b>폭행</b><span>벌금형은 대체로 반년 내 복귀</span></div>
-      </div>
-      <div class="panel rv d1 finds">
-        <div><h5>1. 같은 범죄 유형에서도 자숙 기간의 편차가 크게 나타났다</h5><span>동일한 범죄를 저질렀음에도 몇 개월 만에 복귀한 사례와 수년간 복귀하지 못한 사례가 함께 존재</span></div>
-        <div><h5>2. 형량의 무거움과 자숙 기간이 비례하지 않는다</h5><span>더 무거운 형량을 받은 연예인이 오히려 더 빨리 복귀한 사례 &amp; 가벼운 처벌을 받았더라도<br>장기간 복귀하지 못한 사례 존재</span></div>
-        <div><h5>3. 복귀 방식도 활동 환경에 따라 달라졌다</h5><span>방송이 아닌 음원 발매, 공연, OTT, 유튜브, 해외 활동 등을 통해 복귀하는 사례가 많아<br>형량보다 플랫폼 환경과 시장 여건이 복귀에 큰 영향</span></div>
-      </div>
+    <div class="kicker rv">07 · 스포츠계와 연예계</div>
+    <h2 class="display rv">스포츠계는 '영구 제명',<br>연예계는 '꼼수 복귀'</h2>
+    <div class="prose rv"><p>스포츠계는 K리그나 KBO에서는 마약, 도박, 성범죄 등 중범죄를 저지른 선수에게 '영구 제명', '1년 이상의 실격', '500만 원 이상의 제재금' 등을 명확하게 규정하는 엄격한 징계 처분이 있다. 특히 공정성이 중요시되는 스포츠의 특성을 살려 승부조작이나 스포츠 도박과 같은 범죄를 더 강력히 처벌하여 스포츠 선수를 꿈꾸는 학생들에게 경각심을 심어줌과 동시에 스포츠계에 범죄의 심각성을 환기하고 있다.</p></div>
+    <p class="howto rv">K리그·KBO 범죄 유형별 징계 규정</p>
+    <div style="overflow-x:auto" class="rv">
+    <table class="sp">
+      <tr><th style="width:90px"></th><th>K리그 기준</th><th>KBO 기준</th></tr>
+      <tr><td>마약</td><td>도핑 규정 위반 또는 반사회적 행위로 간주하여 제재</td><td>무기 또는 1년 이상의 실격</td></tr>
+      <tr><td>폭행</td><td>3개월 이상 자격정지 · 5경기 이상 출장정지 · 500만원 이상 제재금</td><td>2개월 이상 참가활동정지 · 50경기 이상 출장정지 · 500만원 이상 제재금</td></tr>
+      <tr><td>성범죄</td><td>(강간 등) 제명 · (기타 성범죄) 6개월 이상 자격정지<br>10경기 이상 출장정지 · 1천만원 이상 제재금</td><td>(성폭행·추행) 영구, 무기 또는 1년 이상 실격<br>(성희롱) 20경기 이상 출장정지 · 200만원 이상 제재금</td></tr>
+      <tr><td>도박</td><td>제명 · 1년 이상의 자격정지 및 출장정지 · 1천만원 이상 제재금 · 사회봉사</td><td>1개월 이상 참가활동정지 · 30경기 이상 출장정지 · 300만원 이상 제재금</td></tr>
+      <tr><td>음주운전</td><td>(면허정지) 8~15경기 출장정지 · 500만원 이상 제재금<br>(면허취소) 15~25경기 출장정지 · 800만원 이상 제재금</td><td>(면허정지) 70경기 출장정지 · (면허취소) 1년 실격처분<br>(2회) 5년 실격 · (3회 이상) 영구 실격</td></tr>
+    </table></div>
+    <div class="reveal-q" id="rq"><div class="ta">스포츠계에는 규정 존재</div><div class="tb">연예계는?</div><div class="hint">클릭하거나 스크롤하면 나타납니다</div></div>
+
+    <div class="prose after rv"><p>반면 연예계에는 합의된 징계 규정이 마련되어 있지 않다. 가수 김창렬은 연이은 폭행 전과에도 불구하고 자숙 기간을 갖지 않고 계속 미디어 활동을 강행했으며, 래퍼 뱃사공은 불법 촬영을 저질러 법적 구속된 상태에서 옥중 앨범을 발매해 공분을 샀다. 정치권에서도 이러한 상황의 문제점을 인지하고, 범법 연예인의 방송 출연 정지 명문화를 시도했다. 2019년 7월 오영훈 의원을 대표로 ▲방송법상 방송심의에 관한 규정에 범죄자에 대한 출연정지·출연금지 등 제재 ▲마약 관련 범죄와 성범죄 또는 음주운전 및 도박 범죄를 저지르고 금고 이상의 형이 확정된 사람을 방송사업자가 방송 출연시키는 것을 금지하는 법안을 발의했지만, 과학기술정보방송통신위원회의 심사 안건으로 상정되지 못했다.</p></div>
+    <div class="law">
+      <div class="card rv"><div class="kicker" style="margin:0 0 6px">2019년 7월 · 오영훈 의원 대표발의</div><h4 style="margin:0 0 10px;font-size:22px">방송법 일부개정안</h4><p style="margin-bottom:10px;display:flex;gap:.3em"><span style="flex:none"><b style="color:#fff">배경</b> ·</span><span>방송에 출연하는 연예인의 범죄 사례 급증.<br>방송의 공적 책임을 위해 범죄자 출연 제재 필요.</span></p><span class="stamp" id="stamp">상정 불발</span></div>
+      <div class="card rv d1"><b style="color:#fff">방송 출연 금지 대상 (금고 이상의 형 확정자)</b><div style="margin-top:10px"><span class="tag">마약류 관련 범죄</span><span class="tag">성폭력·아동청소년 성범죄</span><span class="tag">음주운전</span><span class="tag">도박</span></div><p style="margin-top:8px">위반 시 제작자 벌칙 규정 신설<br>— 그러나 과학기술정보방송통신위원회 심사 안건으로 <b style="color:#fff">상정되지 못했습니다.</b></p></div>
     </div>
   </div>
 </section>
 
 <section class="ch concl" id="c9" data-t="결론">
   <div class="wrap">
-    <div class="kicker rv" style="justify-content:center">09 · 결론</div>
+    <div class="kicker rv" style="justify-content:center">08 · 이제는 객관적 기준을 논할 때</div>
     <h2 class="rv">연예계 내 출연 규정 명문화에 대한<br><span style="color:var(--y)">사회적 논의</span>가 필요하다</h2>
-    <ul>
-      <li class="rv"><span>스포츠계는 승부조작, 도핑, 성범죄 등 사회적 물의를 일으킨 선수에 대해<br>자격정지, 영구제명 등 명확한 징계 규정을 운영하고 있음</span></li>
-      <li class="rv d1">반면 연예계는 법적·제도적 기준이 부족해 자숙 기간과 복귀 시점이 여론에 크게 좌우됨</li>
-      <li class="rv d2">미디어 환경이 변화한 만큼 방송 중심의 규제만으로는 연예인 복귀를 관리하는 데 한계가 있음</li>
-      <li class="rv d3">스포츠계와 같이 객관적이고 일관된 기준을 마련하기 위한 제도적 논의가 필요함</li>
-    </ul>
+    <div class="prose rv"><p>해외의 경우에는 철저한 시장 논리에 의해 범법 연예인이 자연스럽게 연예계에서 퇴출당하는 구조가 자리잡혀 있다. 한국도 해외와 비슷하게 구설수에 오른 연예인들은 자연스럽게 방송국에서 찾지 않으며 잊혀져 가는 것이 일반적이었다. 그러나 전 세계적인 K-콘텐츠 열풍으로 인해 범법 연예인이 한국에서의 부정적인 여론을 피해 도피성 해외 활동을 이어가거나, 지상파에서 출연 정지 처분을 받더라도 OTT나 유튜브를 통해 복귀하는 경우가 다반사다. 이에 따라 플랫폼이 자체적인 출연 가이드라인을 마련해 범법 연예인의 무분별한 복귀를 제한해야 한다는 목소리가 커지고 있다.</p><p>연예인은 청소년에게 미치는 모방 효과와 사회적 파급력이라는 '보이지 않는 공적 책임'을 지고 있다. 대중의 신뢰를 바탕으로 활동하는 직업인인 만큼, 범죄를 저질렀다면 다시 대중 앞에 설 자격에 대한 사회적 검증도 필요하다. 대중문화의 영향력이 커진 만큼, 연예계 역시 자율에만 맡겨둘 것이 아니라 스포츠계처럼 객관적이고 일관된 플랫폼을 아우르는 기준을 마련하기 위한 제도적 논의가 필요하다.</p></div>
   </div>
 </section>
 
@@ -476,7 +466,7 @@ footer .display{font-size:clamp(40px,7vw,80px);display:block;margin-bottom:16px}
   </div>
 </section>
 <div class="tape"></div>
-<footer><span class="display">감사합니다</span>DSJA_5 TeamA+ · <span class="name-blur">○○○</span> <span class="name-blur">○○○</span> <span class="name-blur">○○○</span> <span class="name-blur">○○○</span> 조찬희<br>데이터: 2016.07.01~2026.07.06 SBS 연예뉴스 기사 중 유죄 확정 사례</footer>
+<footer>DSJA_5 TeamA+ · <span class="name-blur">○○○</span> <span class="name-blur">○○○</span> <span class="name-blur">○○○</span> <span class="name-blur">○○○</span> 조찬희 기자<br>데이터: 2016.07.01~2026.07.06 SBS 연예뉴스 기사 중 유죄 확정 사례</footer>
 
 <script>
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];

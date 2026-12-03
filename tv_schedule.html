@@ -144,7 +144,15 @@ table.sc tr:hover td{background:rgba(255,255,255,.03)}
 .final .box{display:inline-block;border:2px solid #fff;border-radius:10px;padding:30px 50px;font-size:clamp(26px,4.4vw,52px);font-weight:900;line-height:1.35;margin-bottom:34px}
 .final .box em{font-style:normal;color:var(--red)}
 footer{text-align:center;color:var(--mute);font-size:13px;padding:40px 20px 50px}
-.name-blur{display:inline-block;filter:blur(4px);user-select:none;-webkit-user-select:none;pointer-events:none}</style>
+.name-blur{display:inline-block;filter:blur(4px);user-select:none;-webkit-user-select:none;pointer-events:none}
+.prose{max-width:720px;font-size:clamp(16.5px,1.5vw,18.5px);line-height:1.9;color:var(--ink2);margin:24px 0 0;text-align:left}
+.prose p{margin:0 0 1.15em}.prose p:last-child{margin-bottom:0}
+.prose.after{margin-top:40px}
+.prose.method{font-size:15.5px;color:var(--mute);border-left:3px solid var(--line);padding-left:18px}
+.intro .dek{font-size:clamp(19px,2.2vw,26px);font-weight:800;color:var(--ink);max-width:760px;margin:0 0 10px;line-height:1.5;border-left:5px solid var(--red);padding-left:18px}
+.intro .meta{color:var(--mute);font-size:13px;margin:0 0 40px}
+.final .prose{margin:30px auto 0;max-width:720px}
+</style>
 </head>
 <body>
 <div id="bar"></div><div id="tip"></div>
@@ -159,25 +167,27 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:40px 20px 50px
   <div class="cue">아래로 스크롤 ↓</div>
 </header>
 
-<section class="ch"><div class="wrap">
-  <div class="kick rv">기획의도 및 문제의식</div>
-  <div class="quote rv">“우리나라는 아직도 드라마 같은 것들 보면 음성해설을 넷플릭스처럼 안 하잖아요. 그건 너무 심각한 것 같아요. … 정말 대작 아니고선 없어요. 그래서 영화도 내가 골라서 볼 수가 없어요. 되게 제한적이죠.”<small>— 시각장애인 시청자</small></div>
-  <div class="grid3" style="margin-top:22px">
-    <div class="card rv"><h4>글로벌 수준에 뒤처진 국내 방송 현실</h4><p>미국 법 적용을 받아 음성해설이 기본적으로 제공되는 넷플릭스 등 글로벌 OTT와 달리, 국내 방송은 여전히 음성해설 콘텐츠 제공에 소극적</p></div>
-    <div class="card rv d1"><h4>박탈당한 콘텐츠 선택권</h4><p>시각장애인 시청자는 본인의 취향이나 라이프스타일에 따라 프로그램을 '골라서' 볼 수 없으며, 방송사가 일방적으로 제공하는 소수의 콘텐츠만 수동적 소비</p></div>
-    <div class="card rv d2"><h4>'제한된 선택지'의 실체 규명</h4><p>당사자가 느끼는 '볼 게 없다'는 체감은 단순한 기분 탓이 아니라, 방송사들의 기계적이고 편의주의적인 편성 때문임을 9만 건의 데이터 분석을 통해 고발</p></div>
-  </div>
+<section class="ch intro"><div class="wrap">
+  <p class="dek rv">화면해설방송 9만 행의 데이터가 폭로한 '접근성 제로'의 실태</p>
+  <p class="meta rv">DSJA TeamA+ 기자 · 데이터: 한국시각장애인연합회 주간 편성안내 (2018.06.25~2026.08.16)</p>
+  <div class="kick rv">소리 없는 거실의 침묵</div>
+  <h2 class="rv">저녁 8시, 시각장애인의 TV는 침묵한다</h2>
+  <div class="prose rv"><p>매일 저녁 8시, 세상이 가장 시끄럽고 활기찬 시간이다. 대다수 가정이 거실에 모여 TV를 켜고 하루의 고단함을 씻어내며 웃음꽃을 피운다. 지상파에서는 수십억 원의 제작비가 투입된 미니시리즈 드라마가 갈등의 정점을 향해 치닫고, 예능 프로그램의 화려한 자막과 웅장한 효과음이 안방극장을 가득 채운다.</p><p>하지만 시각장애인 활동가이자 작가인 장근영 씨의 저녁 8시는 차가운 침묵뿐이다. 장 씨에게 TV는 세상과 소통하는 유일한 창구이자 눈이다. 화면에서 펼쳐지는 인물들의 표정, 눈빛, 대사 사이의 침묵, 극적인 동작들을 설명해 주는 '화면해설방송'이 없다면 장 씨에게 TV는 이해할 수 없는 소음의 파편에 불과하다. 장 씨는 익숙한 손놀림으로 채널을 돌려보지만, 지상파 5개 채널 그 어디에도 화면해설방송의 정겹고 친절한 목소리는 흘러나오지 않는다.</p></div>
+  <div class="quote rv">“우리나라는 아직도 드라마 같은 것들 보면 음성해설을 넷플릭스처럼 안 하잖아요. 그건 너무 심각한 것 같아요. … 정말 대작 아니고선 없어요. 그래서 영화도 내가 골라서 볼 수가 없어요. 되게 제한적이죠.”<small>— 시각장애인 활동가 장근영 씨</small></div>
+  <div class="prose rv"><p>장 씨가 체감하는 미디어 단절과 소외는 단순한 기분 탓일까, 아니면 피할 수 없는 현실일까. 취재팀은 그 실태를 정량적으로 규명하기 위해 방대한 데이터를 분석했다. 한국시각장애인연합회(이하 한시련) 화면해설방송 게시판에 지난 8개년(2018년 6월 25일부터 2026년 8월 16일까지) 동안 게시된 417건의 주간 편성 안내 자료를 입수하여 전수 조사를 진행했다. 총 90,738행에 달하는 정제된 편성표 데이터를 정밀 분석한 결과는 참혹했다. 방송사들은 정부가 제시한 '연간 편성 총량' 규제를 채우기 위해 눈물겨운 화면해설 편성 빈도를 늘렸으나, 정작 시청자들이 가장 TV를 많이 보는 '저녁 황금 시간대'는 철저히 비워두는 교묘한 편법을 쓰고 있었다. 시각장애인 시청자들은 매일 밤 화면 해설 없는 TV 화면 앞에 앉아 있다.</p></div>
 </div></section>
 
 <section class="ch" style="background:var(--bg2)"><div class="wrap">
   <div class="kick rv">데이터 수집</div>
-  <h2 class="rv">8년의 기록, <em>90,738</em>개의 데이터포인트</h2>
+  <h2 class="rv">8년의 기록, <em>90,738</em>행의 데이터가 외치는 진실</h2>
+  <div class="prose rv"><p>분석 대상이 된 한국시각장애인연합회 게시판의 '편성 안내' 데이터는 2018년부터 현재까지 작성 주체가 미디어접근센터(227건)에서 한국시각장애인미디어진흥원(190건)으로 바뀔 때까지 매주 거르지 않고 연도별로 수집되었다. 8년간 축적된 데이터는 무려 91,067행에 달했다.</p></div>
   <div class="grid3 stat3" style="margin-top:28px">
     <div class="card rv"><small>기간</small><b><span data-c="8">0</span>개년</b><span>2018.06.25 ~ 2026.08.16</span></div>
     <div class="card rv d1"><small>방영일</small><b><span data-c="2893" data-f="1">0</span>일</b><span>전국 기준 주간 편성안내</span></div>
     <div class="card rv d2"><small>데이터 규모</small><b><span data-c="90738" data-f="1">0</span>행</b><span>전수 크롤링 및 파싱</span></div>
   </div>
   <div class="note rv">한국시각장애인연합회 주간 편성안내 게시글 417건을 전수 크롤링 및 파싱<br>채널, 방영일, 시작시각, 방영시간, 프로그램명 단위로 편성표를 완벽하게 복원하여 분석</div>
+  <div class="prose method after rv"><p>8년 동안 편성표의 본문 구조는 작성 도구와 담당자의 교체 등으로 인해 최소 5가지 이상의 서로 다른 레이아웃(형식 A~E)으로 변형되어 존재했다. 단일한 규칙으로 데이터를 수집할 경우 특정 시기의 데이터가 통째로 누락되거나 왜곡될 우려가 높았다. 가령 2019년 일부 데이터의 경우 태그가 비정상적으로 쪼개져 '02시 30분'이라는 짧은 텍스트가 4조각으로 분해되어 있거나, 날짜가 채널명보다 앞에 기재되는 등 변칙적인 레이아웃이 가득했다. 또한 2024~2025년의 형식(형식 D)과 2026년의 형식(형식 E)을 동일하게 파싱할 경우 데이터의 99.6%가 제목 결측으로 잘못 수집되는 문제가 발생하기도 했다.</p><p>이러한 데이터 유실을 막기 위해 '레이아웃 자동 판별 알고리즘'을 자체 설계하여 개별 게시글의 구조를 파악하고 맞춤형 파서를 적용했다. 이 전처리 작업을 통해 초기 결측률을 25.0%에서 0.4% 수준으로 대폭 낮추었으며, 중복으로 기록된 326행을 제거하고 방영시간 표기에 명백한 오류가 확인된 329행(0.36%)에 대해서는 시작 시각은 원본 그대로 유지하되 방영시간을 60분으로 표준화하는 보정 작업을 진행했다.</p><p>또한 426종에 달하는 채널명의 오타와 변형 표기를 3단계 정규화 로직을 통해 병합했다. 대소문자나 띄어쓰기 불일치(OCN THRILLS → OCN Thrills), 철자 유사도 기반 병합(OCN Movices → OCN Movies) 등을 통해 엄격히 정제했으며, 이 과정에서 엉뚱한 채널이 잘못 묶이지 않도록 빈도가 높은 채널들을 기준으로 수작업 검토를 병행했다. 그 결과, 최종 90,738행의 유효한 화면해설방송 편성 데이터 테이블을 복원했다.</p></div>
 
   <h3 class="rv" style="margin:70px 0 6px;font-size:24px">표면적 진실: 총량은 규제를 충족하고 있다</h3>
   <div class="panel rv" style="margin-top:16px">
@@ -188,37 +198,33 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:40px 20px 50px
 </div></section>
 
 <section class="ch"><div class="wrap">
-  <div class="kick rv">시간의 문제</div>
+  <div class="kick rv">시간대별 격차</div>
   <h2 class="rv">그러나 접근성은 '총량'이 아닌 <em>'시간'</em>의 문제</h2>
-  <div class="grid2 vs" style="margin-top:28px">
-    <div class="card rv"><div style="color:var(--mute);font-weight:700">규제의 시선 (총량)</div>
-      <svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><circle cx="32" cy="36" r="20"/><path d="M32 36V24M26 8h12M32 8v8"/></svg>
-      <div>1년에 몇 시간을 방송했는가?</div><div class="ok">✓ 기준 충족</div></div>
-    <div class="card hot rv d1"><div style="font-weight:700">시청자의 현실 (시간)</div>
-      <svg viewBox="0 0 64 64" fill="none" stroke="#ff3b3b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="10" width="52" height="34" rx="4"/><path d="M22 54h20M32 44v10"/></svg>
-      <div>내가 TV를 켰을 때 볼 수 있는<br>프로그램이 있는가?</div><div class="red" style="font-size:26px;font-weight:900">?</div></div>
-  </div>
-  <div class="note rv">가장 시청률이 높은 저녁 시간대, 시각장애인 시청자가 리모컨을 들었을 때 화면해설방송은 존재하는가?<br><b>특정 시각의 '동시 편성 수'로 시선을 옮겨야 진짜 현실이 보인다.</b></div>
+  <div class="prose rv"><p>시각장애인 시청자의 실제 일상 생활에 맞추어 TV를 볼 권리를 분석하기 위해 하루 24시간을 15분 단위인 96개의 시간 단위로 분할했다. 그리고 2,893일에 달하는 전체 분석 대상 기간 동안 각 시각별로 동시에 방송 중이어서 시청자가 '직접 선택할 수 있는 화면해설 프로그램 수(평균 동시 편성 수)'를 수치화했다.</p><p>그 결과, 화면해설방송 편성은 심야나 이른 오전·낮 시간대에 심각하게 집중되어 있었으며, 시각장애인들이 사회생활을 마치고 가족들과 여가를 즐겨야 할 저녁 시간대에는 극심한 공백을 보였다.</p></div>
 
-  <h3 class="rv" style="margin:70px 0 6px;font-size:24px">24시간 편성 지형도: 편성표의 사각지대</h3>
+  <h3 class="rv" style="margin:70px 0 6px;font-size:24px">24시간 편성 지형도: 심야의 풍요, 골든타임의 빈곤</h3>
+  <div class="prose rv"><p>구체적으로 살펴보면, 대다수 시민이 사회 활동을 하거나 일하는 낮 시간대인 오전 11시 30분에는 동시에 선택할 수 있는 화면해설 프로그램이 평균 2.77개로 하루 중 가장 풍부한 시청 환경을 제공했다. 그러나 저녁 황금 시간대에 진입하면 화면해설 프로그램 수는 폭락했다. 저녁 7시 45분의 평균 동시 편성 수는 단 0.47개로, 오전 11시 30분과 비교해 약 6배의 격차를 보이며 하루 중 가장 비어 있는 침묵의 시간이 되었다.</p></div>
   <div class="panel rv" style="margin-top:16px" id="c24p">
     <div class="tg" id="tg"><button class="on" data-m="all">전체</button><button class="on" data-m="ter">지상파만</button></div>
     <svg class="ch24" id="c24" viewBox="0 0 900 380"></svg>
     <div class="small">그래프 위를 움직이면 시각별 평균 동시 편성 수가 표시됩니다 · 곡선은 원 보도물 그래프를 옮긴 근사값이며, 최대(11:30, 2.77개)·최소(19:45, 0.47개) 지점은 원문 수치입니다</div>
   </div>
-  <div class="note rv">편성은 심야와 낮에 집중 · 지상파만 한정할 경우, 저녁 시간대의 평균 편성 수는 <b>0.2개 아래</b>로 추락<br><b>하루 중 시청자가 가장 몰리는 시간에 화면해설방송 증발</b></div>
+  <div class="prose after rv"><p>시간대 구간별 요약 수치로 접근하면 차이는 뚜렷하다. 시각장애인들이 모두 잠들었을 법한 심야 시간대(00시~06시)의 평균 동시 편성 수는 1.31개에 달하지만, 온 가족이 거실에 모이는 저녁 시간대(19시~23시)의 평균 동시 편성 수는 0.69개에 불과했다. 즉, 시각장애인 대상 화면해설방송은 황금 시간대보다 심야에 1.90배나 더 많이 쏟아지고 있는 기이한 구조를 보이는 것이다.</p></div>
 </div></section>
 
 <section class="ch" style="background:var(--bg2)"><div class="wrap">
   <div class="kick rv">완전한 단절</div>
   <h2 class="rv">특정 시간대엔 볼 수 있는 채널이 <em>'0'</em>이다</h2>
+  <div class="prose rv"><p>이러한 편성 왜곡은 '무편성 비율(특정 시간대에 화면해설방송을 하는 채널이 단 하나도 없을 확률)'에서 가장 큰 문제를 보인다. 일주일 중 저녁 7시 30분에 채널을 돌렸을 때 전체 42개 분석 채널 중 화면해설방송을 송출하는 곳이 한 곳도 없을 확률은 66.8%에 달했다. 열흘 중 무려 7일 동안은 저녁 7시 반에 시각장애인이 TV를 켜도 소음 외에는 아무것도 들을 수 없다는 것이다. 반면 2시간 전인 오후 5시 30분의 무편성 비율은 4.4%에 그쳤다. 오후 5시 반에는 풍부하게 제공되던 화면 해설 방송 서비스가 시청자들이 가장 필요로 하는 오후 7시 반이 되는 순간 없어져버렸다.</p></div>
   <div class="grid2" style="margin-top:28px">
     <div class="card rv" style="text-align:center;padding:36px 20px"><div style="color:var(--mute)">심야 (00:00 ~ 06:00)<br>해당 시간대가 통째로 비어 있는 날의 비율</div><div class="big" style="margin:14px 0"><span data-c="0.1" data-d="1">0</span>%</div><div style="color:var(--ink2)">(언제든 볼 수 있음)</div></div>
     <div class="card rv d1" style="text-align:center;padding:36px 20px;border-color:var(--red)"><div>저녁 8시대 (20:00)<br>해당 시간대가 통째로 비어 있는 날의 비율</div><div class="big red" style="margin:14px 0"><span data-c="39.2" data-d="1">0</span>%</div><div style="color:var(--ink2)">(전체 채널 기준)</div></div>
   </div>
-  <div class="note rv" style="border:1px solid var(--red)">지상파만 시청하는 가구의 경우, <span class="r">저녁 8시대에 화면해설 프로그램이 하나도 없는 날은 무려 71.5%</span><br>열흘 중 이레는 저녁 시간대 TV 시청이 불가능 · 최장 <b>22.5시간</b> 동안 화면해설 편성이 전무한 날도 존재</div>
+  <h3 class="rv" style="margin:80px 0 6px;font-size:24px">무너진 보편적 복지: 지상파 방송의 저녁 시간대 실종</h3>
+  <div class="prose rv"><p>화면해설방송의 사각지대에서 치명적인 점은 '지상파 방송'의 붕괴다. 지상파는 주파수를 무상으로 대여받아 방송을 송출하므로, 사회적 약자를 포괄한 보편적 미디어 복지를 실현해야 할 법적·윤리적 책무가 있다. 가구 소득이 낮아 케이블 채널이나 유료방송에 가입하기 어려운 저소득층 시각장애인 가구에 지상파는 미디어 접근성의 최후의 보루라고 할 수 있다.</p><p>하지만 데이터는 지상파가 그 의무를 가장 가혹하게 저버렸음을 증명했다. 편성을 매체 유형별로 누적하여 비교해 보면, 낮 시간대에는 지상파가 화면해설 공급량의 상당 부분을 책임지며 버팀목 역할을 해내지만, 저녁 7시를 기점으로 지상파의 기여도는 아예 사라진다. 저녁 시간대에 송출되는 극소수의 화면해설은 대부분 유료방송(OCN, tvN 드라마, Tooniverse 등)의 외화 더빙이나 재방송 편성에 의존하고 있었으며, 지상파의 저녁 화면해설 송출은 찾아볼 수 없었다.</p><p>수치로 따져보면 실태는 더 심각하다. 저녁 8시부터 10시(20시~22시)까지의 이른바 '프라임 타임' 구간에서 지상파 채널 전체의 평균 동시 편성 수는 단 0.17개에 머물렀다. 이는 온갖 방송사들이 문을 닫는 새벽 2시~4시의 지상파 평균 편성 수(0.28개)보다도 훨씬 낮은, 하루 중 전 구간을 통틀어 압도적인 최저치다.</p><p>상황이 이렇다 보니, 저녁 8시대(20시~21시)에 지상파 채널(KBS1, KBS2, MBC, SBS, EBS)을 통틀어 화면해설방송이 아예 편성되지 않는 날의 비율은 71.5%에 이른다. 유료방송에 가입하지 못한 시각장애인 가구는 매일 밤 8시가 되면 10일 중 7일 이상을 지상파 채널에서 완벽히 소외된다. 보편적 복지라는 지상파의 공적 가치는 황금 시간대의 높은 광고 수익과 대중성이라는 자본의 논리 앞에 무참히 무너진 것이다.</p></div>
 
-  <h3 class="rv" style="margin:80px 0 6px;font-size:24px">개선의 역설: 수치가 좋아질수록 저녁은 더 비어간다</h3>
+  <h3 class="rv" style="margin:80px 0 6px;font-size:24px">개선의 역설: 수치는 자라났고, 장벽은 견고해졌다</h3>
+  <div class="prose rv"><p>이러한 실태에 대해 방송업계는 억울함을 호소해 왔다. 실제로 지난 수년간 장애인 미디어 접근성 확대를 위한 규제는 강화되었고, 방송사들 역시 나름의 화면해설 편성을 꾸준히 늘려왔다.</p><p>데이터를 연도별로 쪼개어 시계열 추이를 살펴보면 매우 흥미로운 현상을 볼 수 있다. 저녁 시간대(19시~23시) 전체의 평균 동시 편성 수는 2019년 0.45개에서 꾸준히 우상향하여 2024년에는 1.00개로 두 배 이상 성장했다. 저녁 시간대에 송출되는 화면해설의 양이 늘어난 것 자체는 명백한 사실이다. 이로 인해 저녁 19~23시 사이에 화면해설방송이 한 번이라도 송출되어 전체 시간대가 '통째로 비는 날'의 비율은 2019년 17.1%에서 2025년 2.3%로 급감했다. 겉으로 보이는 규제 지표와 정부 통계로는 장벽이 허물어지고 있는 것처럼 보인다.</p></div>
   <div class="grid2" style="margin-top:16px">
     <div class="card rv" style="text-align:center"><div style="font-weight:700">저녁(19~23시) 평균 동시 편성 수</div>
       <div class="shift"><div><small>2019</small><b>0.45개</b></div><div class="arr">→</div><div><small>2024</small><b>1.00개</b></div></div><span class="tag a">2배 증가</span></div>
@@ -229,7 +235,7 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:40px 20px 50px
     <div style="font-weight:700;margin-bottom:12px">저녁 8시대 무편성일 비율 추이</div>
     <div class="yb" style="height:170px;padding-top:10px" id="nb"></div><div class="yl" id="nl"></div>
   </div>
-  <div class="note rv">저녁 편성이 늘어난 것은 사실. 그러나 <b>증가분이 8시대를 교묘히 비껴간 시간대에 집중</b><br>통계적 성과 달성이 실제 시청권 박탈을 가리고 있는 기만적 구조</div>
+  <div class="prose after rv"><p>그러나 더 자세히 뜯어보면 참담한 '개선의 역설'이 보인다. 주 시청 시간대의 핵심인 '저녁 8시대(20시~21시)'가 통째로 비는 무편성일 비율은 오히려 악화되었다. 2019년 저녁 8시대 무편성일 비율은 32.3%였으나, 저녁 전체 편성이 두 배로 늘어났다는 2025년에는 50.9%로 무려 18.6%포인트나 대폭 악화되었다.</p><p>방송사들이 강화되는 정부의 '연간 화면해설 의무 편성 비율(연간 전체 편성 시간 대비 백분율)' 규제를 맞추기 위해 양적으로는 화면해설방송을 늘렸으나, 제작 비용 부담이 크다. 광고 단가가 가장 비싼 인기 드라마·예능 시간대(8시대) 대신 저녁의 비주류 시간대(7시 극초반이나 밤 10시 이후) 혹은 유료 채널의 심야 시간대로 화면해설을 밀어내고 있다. 양적으로는 늘어났지만 시각장애인들이 실제 일상 속에서 가장 누리고 싶어 하는 프라임 타임의 장벽은 오히려 굳건해졌다.</p></div>
 
   <h3 class="rv" style="margin:80px 0 6px;font-size:24px">연도별 평균 동시 편성 수: 심야 vs 저녁</h3>
   <div class="panel rv" style="margin-top:16px" id="lcp">
@@ -239,9 +245,34 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:40px 20px 50px
   </div>
 </div></section>
 
+<section class="ch" style="background:var(--bg2)"><div class="wrap">
+  <div class="kick rv">채널과 장르의 '편식'</div>
+  <h2 class="rv">특정 장르로 채워진 <em>가짜 다양성</em></h2>
+  <div class="prose rv"><p>방송사들이 의무 편성 수치만 채우기 위해 꼼수를 부리는 흔적은 채널별 편중 현상과 프로그램 편식 현상에서도 고스란히 나타난다.</p><p>8년간 누적 편성 건수를 채널별로 분석한 결과, MBC가 11,528건으로 1위, EBS(9,406건), KBS1(9,097건)이 그 뒤를 이었다. 상위 20개 채널이 전체 8개년 화면해설방송 실적의 98.2%를 차지했다. 일부 공영 방송과 메이저 지상파, 그리고 몇몇 대형 유료 계열사만이 화면해설을 전담하고 있을 뿐, 나머지 수십 개 채널들은 화면해설방송의 제작과 편성에 거의 참여하고 있지 않은 현실이다.</p><p>더 심각한 것은 프로그램 장르의 편향이다. 지난 8년간 시각장애인을 위한 화면해설 편성 횟수 압도적 1위를 기록한 단일 프로그램은 「동물의 왕국」으로, 무려 2,458회 편성되었다. 2위를 차지한 아침 교양 프로그램 「기분 좋은 날」(1,807회)과 휴먼 다큐멘터리 「인간극장」(1,775회) 등이 뒤를 이었다. 상위 20개 프로그램 리스트 중 상당수가 다큐멘터리, 여행, 교양 프로그램에 과도하게 치우쳐 있다.</p></div>
+  <div class="grid2 wide" style="margin-top:26px">
+    <div class="panel rv" id="grp"><div class="gr" id="gr"></div><div class="small">8년간 편성 횟수 · 빨강: 최다 편성 1위 · 흰색: 2~5위 · 회색: 6~20위</div></div>
+    <div style="display:grid;gap:12px">
+      <div class="card rv"><h4>최다 편성 프로그램 1위</h4><p style="color:#fff;font-weight:800;font-size:18px">「동물의 왕국」</p><p>8년간 2,458회 방영</p></div>
+      <div class="card rv d1"><h4>장르 쏠림</h4><p>상위 20위 중 '동물의 왕국', '인간극장', '걸어서 세계속으로' 등 <b style="color:#fff">다큐·여행·교양 장르</b>가 절반</p></div>
+      <div class="card rv d2"><h4>인사이트</h4><p>화면해설 대본 작성이 단순하고 제작 난이도가 낮은 특정 장르에 물량이 극단적으로 쏠림. 시청자가 원하는 드라마나 예능 대신, 비용 효율적인 프로그램의 반복 편성(재방송 추정)으로 쿼터 숫자 부풀리기</p></div>
+    </div>
+  </div>
+  <div class="prose after rv"><p>인물 간의 대사가 빠르게 오가며, 복선과 반전이 많은 드라마나 예능 프로그램의 화면해설방송은 고도의 작가 집필과 정교한 오디오 더빙 작업이 필요하다. 그만큼 제작 단가가 높고 작업 시간이 오래 걸린다. 반면 성우의 내레이션을 원래 제공하는 아침 교양, 다큐멘터리 프로그램은 화면 해설 대본을 제작하기가 쉽고 비용도 적게 든다. 방송사들이 제작 난이도가 낮고 비용이 저렴한 특정 장르를 돌려막으며 법적 편성 규제를 손쉽게 우회하고 있었다. 시각장애인 시청자들은 드라마나 예능 같은 트렌디한 문화에서 배제된 채, 8년 내내 「동물의 왕국」과 같은 여행 다큐멘터리만을 반복해서 봐야 하는 시청 환경에 갇혀 있었다.</p></div>
+
+  <h3 class="rv" style="margin:80px 0 6px;font-size:24px">총량 규제의 실패: 착시 현상과 현실의 괴리</h3>
+  <div style="overflow-x:auto" class="rv"><table class="sc">
+    <tr><th>평가 지표 (Metric)</th><th>행정적 관점 (총량 규제)</th><th class="r">시각장애인 시청자의 현실</th></tr>
+    <tr><td>편성 규모<br><small style="color:var(--mute);font-weight:400">Volume</small></td><td>주당 평균 240건으로 증가<br><span class="pass">합격</span></td><td>프라임타임 무편성 비율 71.5%<br><span class="fail">낙제</span></td></tr>
+    <tr><td>콘텐츠<br><small style="color:var(--mute);font-weight:400">Content</small></td><td>유니크 프로그램 8,870개 확보<br><span class="pass">합격</span></td><td>동물의 왕국 2,458회 등 특정 장르 도배<br><span class="fail">낙제</span></td></tr>
+    <tr><td>전략<br><small style="color:var(--mute);font-weight:400">Strategy</small></td><td>의무 편성 백분율 달성<br><span class="pass">합격</span></td><td><b style="color:#fff">시청자 라이프스타일 고려 0%</b><br>(실루엣 계수 0.199)</td></tr>
+  </table></div>
+  <div class="note rv"><b>현재의 총량 기반 제도는 방송사의 규제 회피를 합법화하는 면죄부로 전락</b></div>
+</div></section>
+
 <section class="ch"><div class="wrap">
-  <div class="kick rv">불평등 증명</div>
+  <div class="kick rv">불평등의 지형도</div>
   <h2 class="rv">로렌츠 곡선과 <em>지니계수 0.259</em></h2>
+  <div class="prose rv"><p>취재팀은 단순히 눈으로 보이는 현상에 머무르지 않고, 화면해설방송의 시간대별 편중 현상이 지닌 심각성을 학술적·수학적 방법론으로 입증했다.</p><p>먼저, 소득 분배의 불평등도를 측정할 때 사용되는 '로렌츠 곡선(Lorenz Curve)'과 '지니계수(Gini Coefficient)' 방법론을 화면해설방송의 24시간 편성량 분포에 적용했다. 24시간 동안 편성이 완전히 균등하게 분배되어 있는 상태를 가정하여 실제 편성량의 누적 곡선을 도출한 결과, 완전 균등선에서 크게 일탈하는 곡선을 그리며 정량적 지니계수가 0.259로 계산되었다. 이는 화면해설방송이 정규적인 일상에 맞추어 고르게 흐르는 것이 아니라, 특정 시간대에 쏠려 있음을 보여준다.</p></div>
   <div class="panel rv" style="margin-top:24px"><div class="lor" id="lor">
     <svg class="lz" viewBox="0 0 300 300">
       <rect x="30" y="10" width="260" height="260" fill="none" stroke="#2c2c35"/>
@@ -265,6 +296,7 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:40px 20px 50px
 <section class="ch" style="background:var(--bg2)"><div class="wrap">
   <div class="kick rv">K-Means 군집화</div>
   <h2 class="rv">무전략의 편성: <em>채널 간 차이가 없다</em></h2>
+  <div class="prose rv"><p>또한, 200행 이상의 유효한 편성을 확보한 주요 21개 채널을 대상으로 24시간 편성 프로파일 데이터를 활용해 비지도 학습 기법인 'K-평균 군집화(K-Means Clustering)'를 수행했다. 채널들이 시간대별로 다양하게 편성·운영되고 있는지를 추적했다.</p><p>클러스터 수(k)를 다양하게 대입하여 실루엣 계수(Silhouette Coefficient)를 산출한 결과, 군집 간 경계가 흐릿한 흔들림을 보였으며, k=3에서 실루엣 계수가 0.199라는 낮은 수치가 나왔다. 군집 0(JTBC, tvN 등 4개 채널)은 심야 비중이 45.2%에 달했고, 군집 2(MBC, KBS1, KBS2, SBS 등 8개 채널)는 낮 비중이 52.4%로 집중되어 있었다.</p></div>
   <div class="grid3 cl" style="margin-top:26px">
     <div class="card rv"><h4>군집 0</h4><div class="sub">심야 집중형</div><div class="ch">JTBC · tvN · Mnet<br>tvN SHOW</div><div class="pill">저녁(19~23시) 비중<b>4.5%</b></div></div>
     <div class="card rv d1"><h4>군집 1</h4><div class="sub">낮 집중형</div><div class="ch">EBS · OBS · KTV · OCN계열<br>Tooniverse · tvN DRAMA</div><div class="pill">저녁(19~23시) 비중<b>18.3%</b></div></div>
@@ -277,49 +309,29 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:40px 20px 50px
     <div class="small">채널 시간대 비중(%) · 군집 0 심야 45.2%, 군집 2 낮 52.4%는 기사 원문 수치, 나머지 막대는 원 그래프를 읽은 근사값</div>
   </div>
   <div class="insight rv"><b>분석 개요:</b> 200행 이상 21개 채널을 대상으로 24시간 편성 분포와 시간대 비중을 벡터화해 KMeans 알고리즘 적용 (k=3)<br><b>군집 공통점:</b> 모든 군집에서 저녁 비중이 극단적으로 낮음<br><b>진단 결론:</b> 최적의 군집화에서도 <b>실루엣 계수는 0.199</b>에 불과<br>⇒ 채널 간 차이가 미미하며, 시청자를 위한 뚜렷한 '편성 전략이나 유형' 자체가 존재하지 않고 할당량을 채우기 급급하다는 것을 의미</div>
+  <div class="prose after rv"><p>주목할 점은 군집화 구조가 모호하고 실루엣 계수가 낮다는 사실 자체가 방송계 전체의 '편성 획일화'를 보여준다는 사실이다. 채널별로 시청자 타겟에 맞춘 창의적이고 자율적인 미디어 접근성 향상을 위한 노력은 없었다. 모든 방송사들이 오직 규정 준수를 위한 수단으로 낮 시간대 재방송이나 심야 시간대 밀어내기라는 일관된 편법을 그대로 공유하고 있어 채널 간의 뚜렷한 유의미한 변별성이 발생하지 않았던 것이다.</p></div>
 </div></section>
 
-<section class="ch"><div class="wrap">
-  <div class="kick rv">선택의 환상</div>
-  <h2 class="rv">특정 장르로 채워진 <em>가짜 다양성</em></h2>
-  <div class="grid2 wide" style="margin-top:26px">
-    <div class="panel rv" id="grp"><div class="gr" id="gr"></div><div class="small">8년간 편성 횟수 · 빨강: 최다 편성 1위 · 흰색: 2~5위 · 회색: 6~20위</div></div>
-    <div style="display:grid;gap:12px">
-      <div class="card rv"><h4>최다 편성 프로그램 1위</h4><p style="color:#fff;font-weight:800;font-size:18px">「동물의 왕국」</p><p>8년간 2,458회 방영</p></div>
-      <div class="card rv d1"><h4>장르 쏠림</h4><p>상위 20위 중 '동물의 왕국', '인간극장', '걸어서 세계속으로' 등 <b style="color:#fff">다큐·여행·교양 장르</b>가 절반</p></div>
-      <div class="card rv d2"><h4>인사이트</h4><p>화면해설 대본 작성이 단순하고 제작 난이도가 낮은 특정 장르에 물량이 극단적으로 쏠림. 시청자가 원하는 드라마나 예능 대신, 비용 효율적인 프로그램의 반복 편성(재방송 추정)으로 쿼터 숫자 부풀리기</p></div>
-    </div>
-  </div>
-
-  <h3 class="rv" style="margin:80px 0 6px;font-size:24px">총량 규제의 실패: 착시 현상과 현실의 괴리</h3>
-  <div style="overflow-x:auto" class="rv"><table class="sc">
-    <tr><th>평가 지표 (Metric)</th><th>행정적 관점 (총량 규제)</th><th class="r">시각장애인 시청자의 현실</th></tr>
-    <tr><td>편성 규모<br><small style="color:var(--mute);font-weight:400">Volume</small></td><td>주당 평균 240건으로 증가<br><span class="pass">합격</span></td><td>프라임타임 무편성 비율 71.5%<br><span class="fail">낙제</span></td></tr>
-    <tr><td>콘텐츠<br><small style="color:var(--mute);font-weight:400">Content</small></td><td>유니크 프로그램 8,870개 확보<br><span class="pass">합격</span></td><td>동물의 왕국 2,458회 등 특정 장르 도배<br><span class="fail">낙제</span></td></tr>
-    <tr><td>전략<br><small style="color:var(--mute);font-weight:400">Strategy</small></td><td>의무 편성 백분율 달성<br><span class="pass">합격</span></td><td><b style="color:#fff">시청자 라이프스타일 고려 0%</b><br>(실루엣 계수 0.199)</td></tr>
-  </table></div>
-  <div class="note rv"><b>현재의 총량 기반 제도는 방송사의 규제 회피를 합법화하는 면죄부로 전락</b></div>
-</div></section>
 
 <section class="ch" style="background:var(--bg2)"><div class="wrap">
-  <div class="kick rv">대안제시</div>
+  <div class="kick rv">법 제도의 구멍과 대안</div>
   <h2 class="rv">'시간대별 <em>최소 편성 쿼터제</em>'의 도입</h2>
+  <div class="prose rv"><p>왜 이런 비정상적인 일이 8년 넘게 해소되지 않고 고착화되었을까. 해답은 정부 규제의 사각지대에 있었다.</p><p>현재 방송통신위원회(이하 방통위)는 장애인 방송 고시를 통해 방송사들에 전체 방송 시간 중 화면해설방송을 일정 비율 이상 편성하도록 의무를 부여하고 있다. 하지만 이 규제 방식은 오로지 '연간 총량(시간 백분율)' 기준이다. 방송사가 화면해설을 시청률이 0%대에 수렴하는 새벽 3시에 송출하든 시청률 20%를 유지하는 저녁 8시 반에 송출하든 의무 편성 수치상으로는 1시간으로 계산된다. 광고 단가 하락을 두려워하는 방송사들이 프라임 타임을 비우고 심야 시간대로 화면해설을 밀어내는 것은 자본의 논리에서 당연한 선택이었다.</p><p>방통위에서도 이 같은 꼼수를 인지하고 프라임 타임에 화면해설 방송 비율을 늘리도록 지시했지만, 아직 권고 사항일 뿐 의무 사항이 아니기에 이윤을 추구해야 하는 방송사들의 변화는 크지 않다.</p><p>전문가들은 이제 단순 '총량 중심 규제'에서 '시간대별 최소 편성 쿼터제'로 법제도의 패러다임이 전면 전환되어야 한다고 목소리를 낸다. 장애인 미디어 접근성에 정통한 전문가들은 "방송사들이 연간 비율만 채우면 면죄부를 받는 현행 고시는 시각장애인들에게 아무런 도움이 되지 않는다. 이제는 비장애인들의 시청률이 높은 프라임 타임(저녁 7시~11시) 구간 내에 반드시 화면해설방송을 최소 일정 비율(예: 5% 이상) 편성하도록 강제하는 '프라임 타임 쿼터'를 명문화해야 한다."고 힘주어 말했다.</p><p>또한, 화면해설방송의 제작 품질에 대한 가이드라인과 재방송 및 재송출 시의 규제 가점 구조도 손봐야 한다. 단순 재방송 비율을 꼼수로 활용해 의무 이행률을 채우는 관행을 막고, 드라마와 예능 장르 등 시각장애인의 시청 다양성을 충족할 수 있는 다양한 장르의 신규 제작에 인센티브를 부여하는 차등화된 규제 설계가 필요하다.</p></div>
   <div class="grid3" style="margin-top:26px">
     <div class="card rv"><h4>1. 규제 패러다임 전환</h4><p>기존의 '연간 총 방영시간 %' 기준 대신, 시청률이 집중되는 <b style="color:var(--red)">프라임타임(19시~23시) 내 '최소 의무 편성 비율'</b> 별도로 신설</p></div>
     <div class="card rv d1"><h4>2. 장르 다양성 지수 도입</h4><p>특정 재방송이나 저비용 다큐멘터리로 할당량을 채우는 어뷰징을 막기 위해 <b style="color:var(--red)">프리미엄 콘텐츠</b>(드라마, 예능) 화면해설 비율을 강제하는 질적 평가 기준 마련</p></div>
     <div class="card rv d2"><h4>3. 투명한 데이터 공개</h4><p>방송통신위원회는 심야/재방송 편성이 의무 비율에 어떻게 반영되고 있는지 <b style="color:var(--red)">세부 지표를 투명하게 공개</b></p></div>
   </div>
-  <div class="note rv">현행 '총량 규제'의 한계를 극복하고, 실질적인 시청권 보장을 위한 <span class="r">'시간대별 최소 쿼터제'</span> 도입이 시급하다.</div>
 </div></section>
 
 <section class="final">
   <div class="wrap">
     <div class="box rv">시청권은 <em>'수치'</em>가 아니라<br>'동시대성'이다</div>
-    <p class="rv" style="color:var(--ink2);font-size:18px;margin:0 0 20px">하루 최장 22.5시간의 무편성 연속 구간.<br>가족들이 거실에 모여 TV를 보는 저녁 8시, 시각장애인의 TV는 침묵한다.</p>
-    <p class="rv" style="color:var(--mute);margin:0 auto">진정한 미디어 접근성은 단순 엑셀 시트 위 총량을 채우는 것이 아니라 비장애인이 TV를 켜는 바로 그 시간에,<br>시각장애인도 함께 웃고 공감할 수 있는 '동시대의 경험'을 보장해야 한다.</p>
+    <div style="font-size:12px;letter-spacing:.22em;font-weight:800;color:var(--red);margin-bottom:6px" class="rv">다시 TV를 켤 그날을 위해</div>
+    <div class="prose rv"><p>다시 장근영 씨의 이야기로 돌아가자. 장 씨는 텔레비전을 보며 씁쓸한 표정을 지었다.</p><p>"우리가 바라는 건 대단한 특혜가 아니에요. 그저 가족들과 함께 밤 8시에 같은 예능 프로그램을 보며 함께 웃고, 같은 주말 드라마를 보며 함께 이야기 나누고 싶은 소박한 일상입니다. 왜 우리에게는 심야에 잠들어야 하는 시간이나 평일 오전에 일해야 하는 시간에만 TV를 보라고 강요하는지 모르겠어요."</p><p>8년간 모인 90,738행의 데이터가 고발하는 현실은 잔혹했다. 미디어가 발달하고 기술이 화려해질수록 그 기술에서 소외된 사회적 약자들이 체감하는 차별의 정도는 심화된다. 방송사들의 '꼼수 편성'과 규제 당국의 '무관심' 속에서 시각장애인들은 가장 외로운 시간에 홀로 TV의 소음만을 듣고 있다.</p><p>의무를 채웠다는 서류 뒤에 가려진 시각장애인들의 소외된 시청권을 얻기 위해, 이제는 정부와 방송통신위원회, 그리고 우리 사회 전체가 답을 내놓아야 한다.</p></div>
   </div>
 </section>
-<footer>DSJA_5 TeamA+ · <span class="name-blur">○○○</span> <span class="name-blur">○○○</span> <span class="name-blur">○○○</span> <span class="name-blur">○○○</span> 조찬희 · 데이터: 한국시각장애인연합회 주간 편성안내 (2018.06.25~2026.08.16)</footer>
+<footer>DSJA_5 TeamA+ · <span class="name-blur">○○○</span> <span class="name-blur">○○○</span> <span class="name-blur">○○○</span> <span class="name-blur">○○○</span> 조찬희 기자 · 데이터: 한국시각장애인연합회 주간 편성안내 (2018.06.25~2026.08.16)</footer>
 
 <script>
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
